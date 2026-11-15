@@ -1,0 +1,6 @@
+data/
+outputs/
+rerun*/
+check_figures/
+__pycache__/
+*.pyc
