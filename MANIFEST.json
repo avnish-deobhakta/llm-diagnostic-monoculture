@@ -1,9 +1,9 @@
 {
- "utc": "2026-11-11T03:02:50.625228+00:00",
- "release": "r7",
+ "utc": "2026-11-26T03:57:31.440816+00:00",
+ "release": "r9",
  "sha256": {
   "PROVENANCE.md": "31d8b4c4809db026175b698c2c22835a5af963ef5d6504afd95621e4856ecb48",
-  "README.txt": "aa986928f8553f6c8f8f524d413a1794aee720db5c77fffb095d4f80f0c8d0ca",
+  "README.txt": "a9f9e047e8fc5c28212b86e229b1c62e9c83b8ad24883b5c0564a44b91cc782c",
   "code/g2f/slate.json": "da92353fb2b9a312cb7395a1a18756c2e2e536ae8722e4bf3e1d4db9b609f78a",
   "code/s3/analyze2.py": "50a658de67c2ef97fb5599bce8a1c6fcd1d74b68dada05f8265c8848d5bc95d2",
   "code/x9/generations.py": "c991a3372e299fcbce9c3d3cb74f7fc750e8a0188ba76ce9875893d3e27da031",
@@ -20,6 +20,8 @@
   "code/x9p/figures/figures.py": "bcb9df7b70ba13ffb8eb0d426215d2c30d74fcc5a9c32f49d204528f48ef8f22",
   "code/x9q/figures/figures.py": "b85b58d13a66b99f07b77e55189a2d4d7f429c4d152f7f151ae566af79fc9389",
   "code/x9r/figures/figures.py": "80fc793dce4e1516c6790114f29a8ae373c6b7ec91c686cb0bb774c91d1ae66f",
+  "code/x9z/figures/fig_example.py": "270ec61d323eb48d2a1b51a9f3c37bfe26df83f5132a126b039c741ca755de7d",
+  "code/x9z/figures/figures.py": "9de321b6d20b0fda7c7eeec6bfdd49f309f63d86c5864a9c09ee7a1ca3e7fa5b",
   "data/cases_s2.jsonl": "822acd226c63e7a8e0ac1eb0387140d1c438621a9b61b239e1d6fcc905984416",
   "data/comparison_after_refill_g2i.jsonl": "264265bc83fb23a74517008c2e26dd3e2100ed0f33fc005c4a38fae2b3204427",
   "data/comparison_initial_g2.jsonl": "1b67829c1fa098cc099cc13c1292da2c8f62f9f8a22d7c456e1ca7759651ebab",
@@ -98,7 +100,12 @@
   "outputs/x9r/fig1_gradient.png": "62a15bfe076a711335eb68018c48109c37554332a7f4d71c1066a19d64923c78",
   "outputs/x9r/fig2_ensembles.png": "1df25038ddc3502242acbfa168386907929d928c346932c18d09f22bc9ca8539",
   "outputs/x9r/fig3_rescue_attraction.png": "106e3c18b0d440f1b29ee05e1a9777a4e958c64e80bfe6cc50c5b93c4f47bf74",
+  "outputs/x9z/example_counts.json": "0df445d9ff381313fc501f3e0391d529f21d21c705d8c666eb6c21b1ab8fdb46",
+  "outputs/x9z/fig1_example_case.png": "6fcbabf1b099db977aee72c4473ab315097f711f286978d2d66b25ad5ca3ae18",
+  "outputs/x9z/fig2_agreement_by_accuracy.png": "40f3cc86190ba5e37c8c4ca4e8b993b7ad8922275d4260ee20a2e22e44671fd5",
+  "outputs/x9z/fig3_panels.png": "efa0adf06b05f15677e2068533c798003b7da336070ddecf3410c6e4c8dd5121",
+  "outputs/x9z/fig4_rescue_attraction.png": "8a9f5dc63e1907bf0866ebfb86dfd1210a80cdf5168d5cabb2549613ff769b53",
   "requirements.txt": "ac6034aa2c41cdcc8064ebca591742d32a1e31d9c6ce48de1f3443ea7301ed34",
-  "run_all.sh": "198eaea9f230e39f1eec1ecb55a0ef1dd3d827116504853e2daa17c72d921d95"
+  "run_all.sh": "4faa6ecb2e71074c631fdcabc4c1c7941dd33403f121d2ea3b15f39295db9be5"
  }
 }
