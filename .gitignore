@@ -3,5 +3,6 @@ outputs/
 rerun*/
 check_figures/
 check_x10b/
+check_prompts/
 __pycache__/
 *.pyc

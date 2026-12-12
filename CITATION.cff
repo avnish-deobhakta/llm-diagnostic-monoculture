@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript (in preparation)."
+title: "Shared diagnostic errors across 29 language models: more accurate models converge on the frontier's wrong answers (analysis code)"
+type: software
+license: MIT
+repository-code: "https://github.com/avnish-deobhakta/llm-diagnostic-monoculture"
+authors:
+  - family-names: Deobhakta
+    given-names: "Avnish A."
+    orcid: "https://orcid.org/0000-0001-8571-5539"
+  - family-names: Drucker
+    given-names: David
+  - family-names: Rosen
+    given-names: "Richard B."
+  - family-names: Herskowitz
+    given-names: William
+  - family-names: Tai
+    given-names: "Tak Yee Tania"
+  - family-names: Riina
+    given-names: Nicholas
+  - family-names: Harris
+    given-names: Alon
+  - family-names: Tsai
+    given-names: "James C."
+  - family-names: Pasquale
+    given-names: "Louis R."

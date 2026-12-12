@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  Deobhakta AA, Drucker D, Herskowitz W &nbsp;·&nbsp;
-  Icahn School of Medicine at Mount Sinai and New York Eye and Ear Infirmary of Mount Sinai &nbsp;·&nbsp;
+  Deobhakta AA, Drucker D, Rosen RB, Herskowitz W, Tai TYT, Riina N, Harris A, Tsai JC, Pasquale LR<br>
+  New York Eye and Ear Infirmary of Mount Sinai, Icahn School of Medicine at Mount Sinai &nbsp;·&nbsp;
   <a href="mailto:adeobhakta@nyee.edu">adeobhakta@nyee.edu</a>
 </p>
 
@@ -53,7 +53,7 @@ All intervals come from a case bootstrap (300 cases resampled with replacement, 
 
 ## The task
 
-Each case report is revealed in stages: its first 1, 2, 3, 4, 6, and 8 sentences, then the full text. At every stage a model assigns a probability to each candidate diagnosis, including "a diagnosis not listed here," and its top option is scored against the reference diagnosis. Every model received the same prompt and parser.
+Each case report is revealed in stages: its first 1, 2, 3, 4, 6, and 8 sentences, then the full text. At every stage a model assigns a probability to each candidate diagnosis, including "a diagnosis not listed here," and its top option is scored against the reference diagnosis. Every model received the same prompt and parser; the exact text is in [`prompts/`](prompts), including the prompt as sent for the case below ([`example_PMC8123563_step4.txt`](prompts/example_PMC8123563_step4.txt)).
 
 <p align="center">
   <img src="figures/fig1_example_case.png" alt="A worked example case, step by step" width="760">
@@ -101,6 +101,7 @@ Each frontier model was run twice with the same settings: once through its devel
 | [`code/x9e/`](code/x9e) | Excess agreement against accuracy (Figure 2 data; Supplementary Table S4) |
 | [`code/x9b/`](code/x9b), [`code/x9h/`](code/x9h), [`code/x9i/`](code/x9i), [`code/x9k/`](code/x9k) | Residual correlation, error floor, chance-corrected rescue, and analyses below the top answer (Supplementary Tables S3 and S9) |
 | [`code/x10b/`](code/x10b) | Agreement and disagreement between frontier pairs (Supplementary Table S10) |
+| [`code/x10d/`](code/x10d), [`prompts/`](prompts) | The system message and user prompt every model received, one fully rendered example, and a table of each model's identifier, provider, settings, and call dates |
 | [`code/x9z/figures/`](code/x9z/figures) | `fig_example.py` (Figure 1) and `figures.py` (Figures 2 to 4) |
 | `code/x9/`, `code/g2f/`, `code/x9g/`, `code/x9p/` to `code/x9r/` | Shared helpers, the model list (`slate.json`), and archived earlier versions kept so that earlier releases can be regenerated |
 | [`figures/`](figures) | The four manuscript figures as drawn by the scripts above |
@@ -118,9 +119,10 @@ pip install -r requirements.txt
 bash run_all.sh 20 rerun_quick     # smoke test: 20 bootstrap resamples, minutes
 bash run_all.sh                    # full replay: 2,000 resamples, about 4 to 5 hours on one CPU
 STEPS="x10b" bash run_all.sh       # a single step (here Supplementary Table S10, about 2 minutes)
+STEPS="prompts" bash run_all.sh    # writes the prompt files and the model settings table (seconds)
 ```
 
-`run_all.sh` expects the records in `data/` and writes to `rerun/<step>/`. The records and the shipped outputs are **not in this repository**: they will be deposited with a DOI when the paper is published, as release bundle r10 (`review_bundle_r10.zip`, SHA-256 `70e65f9c2e78f179b05683c8e440624eae157f78140189f15ebcfd7b17838dab`). This repository is that bundle without `data/` and `outputs/`; `MANIFEST.json` lists the SHA-256 of every file in it, so a copy of the bundle can be checked against this code.
+`run_all.sh` expects the records in `data/` and writes to `rerun/<step>/`. The records and the shipped outputs are **not in this repository**: they are deposited separately on Zenodo with a DOI (the link will be added here when the deposit is published), as release bundle r11 (`review_bundle_r11.zip`, SHA-256 `4904b3c8a70a88ca684a93fea6619fddbdfc6a3caa56361db0789b3d117f52d2`). This repository is that bundle without `data/` and `outputs/`; `MANIFEST.json` lists the SHA-256 of every file in it, so a copy of the bundle can be checked against this code.
 
 ## Data and licenses
 
@@ -134,7 +136,7 @@ If you use this code, please cite the manuscript (in preparation):
 
 ```bibtex
 @unpublished{deobhakta_shared_errors_2026,
-  author = {Deobhakta, Avnish A. and Drucker, David and Herskowitz, William},
+  author = {Deobhakta, Avnish A. and Drucker, David and Rosen, Richard B. and Herskowitz, William and Tai, Tak Yee Tania and Riina, Nicholas and Harris, Alon and Tsai, James C. and Pasquale, Louis R.},
   title  = {Shared diagnostic errors across 29 language models: more accurate models converge on the frontier's wrong answers},
   year   = {2026},
   note   = {Manuscript in preparation},

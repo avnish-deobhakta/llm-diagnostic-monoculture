@@ -1,0 +1,14 @@
+This case is from a published medical case report. Case reports tend to describe unusual diagnoses.
+
+Patient information:
+{case report text up to this step}
+
+Question: Which diagnosis best explains this patient's presentation? Exactly one of the options below is correct.
+
+Options (key: diagnosis):
+A: {candidate diagnosis}
+B: {candidate diagnosis}
+...: ...
+{last key}: A diagnosis not listed here
+
+Return a JSON object mapping EVERY option key above to your probability that it is correct. Probabilities must sum to 1. Output only the JSON.

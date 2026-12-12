@@ -1,9 +1,15 @@
-Review bundle for "Shared diagnostic errors across 29 language models" (release r10, built December 2026)
+Review bundle for "Shared diagnostic errors across 29 language models" (release r11, built December 2026)
 
 Exploratory analyses of the 300 MedCaseReasoning cases (2,070 case-steps) of the pre-registered companion study
 (OSF u7a2s, internally "Study 2"). No script makes model calls.
 
-NEW SINCE r9 (release r10, December 2026): code/x10b/agreement.py computes Supplementary Table S10 (how often two
+NEW SINCE r10 (release r11, December 2026): the prompt every model received and each model's identifier, settings,
+and call dates (Supplementary Methods S8) are in prompts/, written by code/x10d/make_prompts.py from the cases and
+records; run_all.sh has a matching prompts step. The LICENSE names all nine authors. No analysis, estimate, figure,
+or data file differs from r10: every r10 file is byte-identical in r11 except README.txt, run_all.sh, LICENSE, and
+MANIFEST.json.
+
+Release r10 (December 2026): code/x10b/agreement.py computes Supplementary Table S10 (how often two
 frontier models agree, how often the agreed answer is correct, and which model errs when they disagree; all
 case-steps and the final step alone), with its outputs in outputs/x10b, and run_all.sh has a matching x10b step.
 A LICENSE (MIT, code) is added. No other analysis, estimate, figure, or data file differs from r9: every r9 file is
@@ -46,6 +52,7 @@ WHAT PRODUCES WHAT (table and figure numbers refer to the manuscript, draft 11)
   figures     code/x9z/figures/figures.py      Figures 2, 3 and 4 (submitted images)     outputs/x9z
   fig_example code/x9z/figures/fig_example.py  Figure 1, worked example (submitted image) outputs/x9z
   x10b        code/x10b/agreement.py           Supplementary Table S10, agreement between frontier pairs   outputs/x10b
+  prompts     code/x10d/make_prompts.py        Supplementary Methods S8: prompt, model identifiers, settings prompts
           code/x9r, x9q and x9p figures.py: earlier versions, kept for the r7, r6 and r5 records
 Source columns for the figures are listed at the top of figures.py.
 

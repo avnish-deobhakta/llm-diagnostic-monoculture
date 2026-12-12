@@ -1,0 +1,37 @@
+run,model,requested_model_id,model_reported_by_provider,provider,reasoning_setting,reasoning_model,max_output_tokens,temperature,first_call_utc,last_call_utc,attempt_records,answers_at_steps_with_text,top_only_answers
+frontier first run,fable,claude-fable-5-1,claude-fable-5-1,developer API,medium,yes,32000,not set,2026-11-03T00:54:01+00:00,2026-11-03T01:32:29+00:00,2370,2070,0
+frontier first run,argon,gemini-4-argon,gemini-4-argon,developer API,medium,yes,32000,not set,2026-11-03T00:54:02+00:00,2026-11-03T01:32:32+00:00,2370,2070,0
+frontier first run,astra,gpt-6-astra,gpt-6-astra,developer API,medium,yes,32000,not set,2026-11-03T00:54:06+00:00,2026-11-03T01:32:40+00:00,2370,2070,0
+frontier second run,astra,openai/gpt-6-astra,openai/gpt-6-astra,openrouter,medium,yes,32000,not set,2026-11-05T18:00:36+00:00,2026-11-05T22:19:30+00:00,2448,2070,0
+frontier second run,fable,anthropic/claude-fable-5.1,anthropic/claude-fable-5.1,openrouter,medium,yes,32000,not set,2026-11-05T18:00:36+00:00,2026-11-05T22:19:32+00:00,2454,2070,0
+frontier second run,argon,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,openrouter,medium,yes,32000,not set,2026-11-05T18:00:36+00:00,2026-11-05T22:19:31+00:00,2475,2070,0
+comparison,gpt-3.5-turbo-0125,,,,,no,4000,1.0,2026-11-04T05:40:34+00:00,2026-11-04T05:51:56+00:00,11,0,0
+comparison,gpt-4o-2024-05-13,,,,,no,4000,1.0,2026-11-04T05:40:34+00:00,2026-11-04T05:51:56+00:00,11,0,0
+comparison,gpt-4-0613,,,,,no,4000,1.0,2026-11-04T05:40:34+00:00,2026-11-04T05:51:56+00:00,11,0,0
+comparison,mistral-large-2407,mistralai/mistral-large-2407,mistralai/mistral-large-2407,openrouter,default,no,4000,1.0,2026-11-04T05:40:34+00:00,2026-11-05T09:42:00+00:00,2549,2070,0
+comparison,llama-3.1-70b,meta-llama/llama-3.1-70b-instruct,meta-llama/llama-3.1-70b-instruct,openrouter,default,no,4000,1.0,2026-11-04T05:40:34+00:00,2026-11-05T09:41:58+00:00,2638,2070,0
+comparison,gpt-4.1-2025-04-14,gpt-4.1-2025-04-14,gpt-4.1-2025-04-14,openai,default,no,4000,1.0,2026-11-04T05:40:35+00:00,2026-11-04T07:01:46+00:00,2370,2070,0
+comparison,claude-sonnet-4.5,anthropic/claude-sonnet-4.5,anthropic/claude-sonnet-4.5,openrouter,default,no,4000,1.0,2026-11-04T05:40:37+00:00,2026-11-05T09:42:01+00:00,2570,2070,0
+comparison,gemma-2-27b,google/gemma-2-27b-it,google/gemma-2-27b-it,openrouter,default,no,4000,1.0,2026-11-04T05:40:37+00:00,2026-11-05T09:42:01+00:00,2685,2070,0
+comparison,llama-4-maverick,meta-llama/llama-4-maverick,meta-llama/llama-4-maverick,openrouter,default,no,4000,1.0,2026-11-04T05:40:38+00:00,2026-11-05T14:12:57+00:00,2613,2070,0
+comparison,qwen-2.5-72b,qwen/qwen-2.5-72b-instruct,qwen/qwen-2.5-72b-instruct,openrouter,default,no,4000,1.0,2026-11-04T05:40:39+00:00,2026-11-05T09:42:00+00:00,2713,2070,0
+comparison,mistral-medium-3.1,mistralai/mistral-medium-3.1,mistralai/mistral-medium-3.1,openrouter,default,no,4000,1.0,2026-11-04T05:40:41+00:00,2026-11-05T09:42:03+00:00,2584,2070,0
+comparison,deepseek-v3-1226,deepseek/deepseek-chat,deepseek/deepseek-chat,openrouter,default,no,4000,1.0,2026-11-04T05:40:42+00:00,2026-11-05T14:13:00+00:00,2721,2070,4
+comparison,deepseek-v3.1-terminus,deepseek/deepseek-v3.1-terminus,deepseek/deepseek-v3.1-terminus,openrouter,default,no,4000,1.0,2026-11-04T05:40:43+00:00,2026-11-05T09:42:05+00:00,2613,2070,0
+comparison,qwen3-235b-2507,qwen/qwen3-235b-a22b-2507,qwen/qwen3-235b-a22b-2507,openrouter,default,no,4000,1.0,2026-11-04T05:40:45+00:00,2026-11-05T09:42:05+00:00,2597,2070,0
+comparison,gpt-5-2025-08-07,gpt-5-2025-08-07,gpt-5-2025-08-07,openai,default,yes,16000,not set,2026-11-04T05:40:45+00:00,2026-11-04T17:23:43+00:00,2371,2070,0
+comparison,gemma-3-27b,google/gemma-3-27b-it,google/gemma-3-27b-it,openrouter,default,no,4000,1.0,2026-11-04T05:40:46+00:00,2026-11-05T09:23:28+00:00,2755,2070,1
+comparison,gemma-4-31b,google/gemma-4-31b-it,google/gemma-4-31b-it,openrouter,default,no,4000,1.0,2026-11-04T05:40:46+00:00,2026-11-05T09:42:07+00:00,2670,2069,19
+comparison,llama-3.1-8b,meta-llama/llama-3.1-8b-instruct,meta-llama/llama-3.1-8b-instruct,openrouter,default,no,4000,1.0,2026-11-04T05:40:49+00:00,2026-11-04T17:23:17+00:00,2385,2070,0
+comparison,aion-rp-llama-3.1-8b,aion-labs/aion-rp-llama-3.1-8b,aion-labs/aion-rp-llama-3.1-8b,openrouter,default,no,4000,1.0,2026-11-04T05:40:50+00:00,2026-11-05T09:42:09+00:00,3389,2032,117
+comparison,mistral-small-24b-2501,mistralai/mistral-small-24b-instruct-2501,mistralai/mistral-small-24b-instruct-2501,openrouter,default,no,4000,1.0,2026-11-04T05:40:51+00:00,2026-11-04T17:23:17+00:00,2522,2070,4
+comparison,dolphin-mistral-24b,cognitivecomputations/dolphin-mistral-24b-venice-edition,cognitivecomputations/dolphin-mistral-24b-venice-edition,openrouter,default,no,4000,1.0,2026-11-04T05:40:51+00:00,2026-11-05T09:42:08+00:00,2649,2070,0
+comparison,gemini-2.5-pro,google/gemini-2.5-pro,google/gemini-2.5-pro,openrouter,default,yes,16000,not set,2026-11-04T05:40:56+00:00,2026-11-05T09:42:18+00:00,2457,2070,1
+comparison,deepseek-v4-pro-0813,deepseek/deepseek-v4-pro-0813,deepseek/deepseek-v4-pro-0813,openrouter,default,yes,16000,not set,2026-11-04T05:41:10+00:00,2026-11-05T09:43:41+00:00,2563,2067,2
+comparison,mistral-large-4,mistralai/mistral-large-4-0,mistralai/mistral-large-4-0,openrouter,default,yes,16000,not set,2026-11-04T05:41:31+00:00,2026-11-07T20:04:49+00:00,2942,2063,75
+comparison,qwen3.8-max-0902,qwen/qwen3.8-max-0902,qwen/qwen3.8-max-0902,openrouter,default,yes,16000,not set,2026-11-04T05:42:49+00:00,2026-11-07T20:25:51+00:00,3282,2035,69
+comparison,mixtral-8x22b,mistralai/mixtral-8x22b-instruct,mistralai/mixtral-8x22b-instruct,openrouter,default,no,4000,1.0,2026-11-04T06:07:03+00:00,2026-11-05T09:42:00+00:00,3107,2069,149
+comparison,gpt-4-turbo-2024-04-09,openai/gpt-4-turbo,,,,no,4000,1.0,2026-11-04T06:07:03+00:00,2026-11-04T06:09:46+00:00,25,0,0
+comparison,mistral-large-2402,mistralai/mistral-large,mistralai/mistral-large,openrouter,default,no,4000,1.0,2026-11-04T06:07:03+00:00,2026-11-05T09:41:58+00:00,2545,2070,0
+comparison,gpt-4o-2024-08-06,gpt-4o-2024-08-06,gpt-4o-2024-08-06,openai,default,no,4000,1.0,2026-11-04T06:07:04+00:00,2026-11-04T07:01:46+00:00,2370,2070,0
+comparison,gpt-4o-mini-2024-07-18,gpt-4o-mini-2024-07-18,gpt-4o-mini-2024-07-18,openai,default,no,4000,1.0,2026-11-04T06:07:04+00:00,2026-11-04T07:01:46+00:00,2370,2070,0

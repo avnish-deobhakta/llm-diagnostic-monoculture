@@ -1,13 +1,14 @@
 {
- "utc": "2026-12-12T05:13:25.496500+00:00",
- "release": "r10",
+ "utc": "2026-12-12T19:04:36.071015+00:00",
+ "release": "r11",
  "sha256": {
-  "LICENSE": "0346b99fa61f6c762865e77846e4eae16b9355479b27ba166883d64424fc1972",
+  "LICENSE": "f82c68ec12f929f6b9bc9cc715fd4b70039c3b07cd5faa62b2cd563db4770f27",
   "PROVENANCE.md": "31d8b4c4809db026175b698c2c22835a5af963ef5d6504afd95621e4856ecb48",
-  "README.txt": "94f6278942b2450a29bfd5c0f810bb3081be393bc266c30f56f9f1726de4d4f5",
+  "README.txt": "d2605b33af2042182cd5c45c5c7a5a1c908a947c9baf33c5f943e025e502e433",
   "code/g2f/slate.json": "da92353fb2b9a312cb7395a1a18756c2e2e536ae8722e4bf3e1d4db9b609f78a",
   "code/s3/analyze2.py": "50a658de67c2ef97fb5599bce8a1c6fcd1d74b68dada05f8265c8848d5bc95d2",
   "code/x10b/agreement.py": "b6ac2bb8e9a3825667c3694fd0434d611c03f8567db5fc6addeeacc945e60847",
+  "code/x10d/make_prompts.py": "fb4a8802b61fc82ba518fb7d5cbdf575723ad8058c6fc3464dee383413c409c9",
   "code/x9/generations.py": "c991a3372e299fcbce9c3d3cb74f7fc750e8a0188ba76ce9875893d3e27da031",
   "code/x9b/generations2.py": "c4186f0c9226a49c1f44bbdfa2332d035686da8160b4746c88ae782c30f2678d",
   "code/x9e/gradient.py": "c0fe24cd12577ce8c95d66d340169b62150063c78045affab7ef9457c73b14fe",
@@ -109,7 +110,13 @@
   "outputs/x9z/fig2_agreement_by_accuracy.png": "40f3cc86190ba5e37c8c4ca4e8b993b7ad8922275d4260ee20a2e22e44671fd5",
   "outputs/x9z/fig3_panels.png": "efa0adf06b05f15677e2068533c798003b7da336070ddecf3410c6e4c8dd5121",
   "outputs/x9z/fig4_rescue_attraction.png": "8a9f5dc63e1907bf0866ebfb86dfd1210a80cdf5168d5cabb2549613ff769b53",
+  "prompts/README.md": "9fb801802e94a4801da55b187019769eed82762a185883034974fa117497754b",
+  "prompts/example_PMC8123563_step4.txt": "a63e6dd7c91d84f5a5a0deb7ad16dddb745bc187e1200c3b1915cdea622433d1",
+  "prompts/models_and_settings.csv": "d04337b59129aedcbf05dfc823649e82ebfeae5b2f185c6cdf5e17bc7dab3949",
+  "prompts/system_message.txt": "00713aa568681200e49e804921a4e3e6ef7c64b82a733e4a11259676870577d9",
+  "prompts/top_only_template.txt": "74cb06e8b585381cfa3884198ced9514dba813bdf42ae74d7bba010e18f3269a",
+  "prompts/user_template.txt": "71b17ed2db72a0d206e442560e75c7b3807450aab7dc0a758dc23ac5de383218",
   "requirements.txt": "ac6034aa2c41cdcc8064ebca591742d32a1e31d9c6ce48de1f3443ea7301ed34",
-  "run_all.sh": "d69af068f1793b718e3dc55a28ad05895a1708f6c240c76ef4e2aed86ec907c8"
+  "run_all.sh": "a495a1837585f39456b137b9edca537bbd6b8e4d562d5d475f27cea7a0b40888"
  }
 }

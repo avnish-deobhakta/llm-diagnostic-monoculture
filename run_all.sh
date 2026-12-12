@@ -16,7 +16,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 C="$ROOT/code"
 D="$ROOT/data"
 PY="${PYTHON:-python3}"
-STEPS="${STEPS:-x9l x9b x9e x9f x9g x9h x9i x9k x9m x9n figures fig_example x10b}"
+STEPS="${STEPS:-x9l x9b x9e x9f x9g x9h x9i x9k x9m x9n figures fig_example x10b prompts}"
 # The registered scorer lives in code/s3; the scripts also import shared helpers from sibling folders.
 export PYTHONPATH="$C/s3:$C/x9:$C/x9b:$C/x9f:$C/x9h:$C/x9m${PYTHONPATH:+:$PYTHONPATH}"
 CASES="$D/cases_s2.jsonl"
@@ -45,4 +45,5 @@ run x9n "$C/x9n/review4.py" --cases "$CASES" --openrouter "$OR" --gen "$GEN" --s
 run figures "$C/x9z/figures/figures.py" --x9m-dir "$OUT/x9m" --x9e-dir "$OUT/x9e"   # Figures 2, 3 and 4
 run fig_example "$C/x9z/figures/fig_example.py" --cases "$CASES" --frontier "$OR" --gen "$GEN"   # Figure 1, the worked example case
 run x10b "$C/x10b/agreement.py" --cases "$CASES" --frontier "$OR" --B "$B"   # Supplementary Table S10, agreement between frontier pairs
+run prompts "$C/x10d/make_prompts.py" --cases "$CASES" --native "$NATIVE" --openrouter "$OR" --gen "$GEN" --slate "$SLATE"   # Supplementary Methods S8: prompt text, model identifiers and settings
 echo "done: $OUT"
