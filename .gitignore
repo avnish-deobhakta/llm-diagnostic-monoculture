@@ -2,5 +2,6 @@ data/
 outputs/
 rerun*/
 check_figures/
+check_x10b/
 __pycache__/
 *.pyc

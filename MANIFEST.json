@@ -1,11 +1,13 @@
 {
- "utc": "2026-11-26T03:57:31.440816+00:00",
- "release": "r9",
+ "utc": "2026-12-12T05:13:25.496500+00:00",
+ "release": "r10",
  "sha256": {
+  "LICENSE": "0346b99fa61f6c762865e77846e4eae16b9355479b27ba166883d64424fc1972",
   "PROVENANCE.md": "31d8b4c4809db026175b698c2c22835a5af963ef5d6504afd95621e4856ecb48",
-  "README.txt": "a9f9e047e8fc5c28212b86e229b1c62e9c83b8ad24883b5c0564a44b91cc782c",
+  "README.txt": "94f6278942b2450a29bfd5c0f810bb3081be393bc266c30f56f9f1726de4d4f5",
   "code/g2f/slate.json": "da92353fb2b9a312cb7395a1a18756c2e2e536ae8722e4bf3e1d4db9b609f78a",
   "code/s3/analyze2.py": "50a658de67c2ef97fb5599bce8a1c6fcd1d74b68dada05f8265c8848d5bc95d2",
+  "code/x10b/agreement.py": "b6ac2bb8e9a3825667c3694fd0434d611c03f8567db5fc6addeeacc945e60847",
   "code/x9/generations.py": "c991a3372e299fcbce9c3d3cb74f7fc750e8a0188ba76ce9875893d3e27da031",
   "code/x9b/generations2.py": "c4186f0c9226a49c1f44bbdfa2332d035686da8160b4746c88ae782c30f2678d",
   "code/x9e/gradient.py": "c0fe24cd12577ce8c95d66d340169b62150063c78045affab7ef9457c73b14fe",
@@ -27,6 +29,8 @@
   "data/comparison_initial_g2.jsonl": "1b67829c1fa098cc099cc13c1292da2c8f62f9f8a22d7c456e1ca7759651ebab",
   "data/frontier_native_q2.jsonl": "6c50b3c9dea55e061314c932b06b1ec11fb5b8b620b3675a9e0d48a284a5cfed",
   "data/frontier_openrouter_g2g.jsonl": "5723f01b8fbed19d01f44bc0dea56c568fea3657eb3ea896e1caeb7dfe680494",
+  "outputs/x10b/agreement_value.csv": "21f492da59ccee78a5dd14f9d90a791d1fdd03a3b3650a200164034d26802c3c",
+  "outputs/x10b/agreement_value.json": "6c14c3524e07d2fa7b4ac39a9cbef269b5a4e2aa53a46959d1a3282df5ce5c6b",
   "outputs/x9l_snapshot/MANIFEST.json": "93720dfa004a4619a6c1b0f59c5908397e13800fa05f006d2cd4446a18d1a3e7",
   "outputs/x9l_snapshot/SNAPSHOT.json": "2908525f152e6ed0cff5ba3da2764cc478836b49466e92ace63b3a5717bb6c06",
   "outputs/x9l_snapshot/x9b/curves2.csv": "e896f636601c6b21a9dcc541c990d5cf1f2e2068452a00387729a1c2be407136",
@@ -106,6 +110,6 @@
   "outputs/x9z/fig3_panels.png": "efa0adf06b05f15677e2068533c798003b7da336070ddecf3410c6e4c8dd5121",
   "outputs/x9z/fig4_rescue_attraction.png": "8a9f5dc63e1907bf0866ebfb86dfd1210a80cdf5168d5cabb2549613ff769b53",
   "requirements.txt": "ac6034aa2c41cdcc8064ebca591742d32a1e31d9c6ce48de1f3443ea7301ed34",
-  "run_all.sh": "4faa6ecb2e71074c631fdcabc4c1c7941dd33403f121d2ea3b15f39295db9be5"
+  "run_all.sh": "d69af068f1793b718e3dc55a28ad05895a1708f6c240c76ef4e2aed86ec907c8"
  }
 }

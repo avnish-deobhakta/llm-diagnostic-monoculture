@@ -1,16 +1,19 @@
-Review bundle for "Shared diagnostic errors across 29 language models" (release r9, built 25 November 2026)
+Review bundle for "Shared diagnostic errors across 29 language models" (release r10, built December 2026)
 
 Exploratory analyses of the 300 MedCaseReasoning cases (2,070 case-steps) of the pre-registered companion study
 (OSF u7a2s, internally "Study 2"). No script makes model calls.
 
-Release r8 was built earlier the same day and is superseded: its figure step rewrote a compiled Python cache file
-(code/s3/__pycache__), so its manifest differed from r7 in one file that is not source code. r9 is built with
-cache writing off; every r7 file is byte-identical in r9 except README.txt, run_all.sh and MANIFEST.json.
+NEW SINCE r9 (release r10, December 2026): code/x10b/agreement.py computes Supplementary Table S10 (how often two
+frontier models agree, how often the agreed answer is correct, and which model errs when they disagree; all
+case-steps and the final step alone), with its outputs in outputs/x10b, and run_all.sh has a matching x10b step.
+A LICENSE (MIT, code) is added. No other analysis, estimate, figure, or data file differs from r9: every r9 file is
+byte-identical in r10 except README.txt, run_all.sh, and MANIFEST.json.
 
-NEW SINCE r7: Figure 1 of the manuscript (a worked example case) is drawn by code/x9z/figures/fig_example.py, and the
-wording inside Figures 2 to 4 follows the manuscript text (code/x9z/figures/figures.py). No analysis, estimate or
-data file differs from r7. In the manuscript the "native" records are called the first run and the "OpenRouter
-rerun" the second run, a "triple" is a panel and a "lineage" is a model family; file and column names are unchanged.
+Earlier releases: r9 (November 25, 2026) added Figure 1 of the manuscript (a worked example case, drawn by
+code/x9z/figures/fig_example.py) and matched the wording inside Figures 2 to 4 to the manuscript text
+(code/x9z/figures/figures.py); r8 was superseded the same day because its figure step wrote a compiled Python cache
+file into the bundle. In the manuscript the "native" records are called the first run and the "OpenRouter rerun"
+the second run, a "triple" is a panel, and a "lineage" is a model family; file and column names are unchanged.
 
 QUICK START (from the folder this README is in)
   pip install -r requirements.txt
@@ -24,9 +27,10 @@ QUICK START (from the folder this README is in)
 run_all.sh sets PYTHONPATH (the registered scorer is code/s3/analyze2.py; shared helpers are in code/x9, x9b, x9f,
 x9h, x9m), passes every input and output argument, and writes to <output root>/<step>/ without touching outputs/.
 Select steps with STEPS="x9m x9n figures"; x9m reads <output root>/x9l and x9n reads <output root>/x9m.
+The x10b step (Supplementary Table S10) reads only the cases and the second-run frontier records; about 2 minutes.
 requirements.txt lists the versions the release was tested with.
 
-WHAT PRODUCES WHAT (table and figure numbers refer to the JAMIA manuscript, draft 11)
+WHAT PRODUCES WHAT (table and figure numbers refer to the manuscript, draft 11)
   x9l  code/x9l/benchmarks.py     triple list, B0 to B3, snapshot tables            outputs/x9l_snapshot/x9l
   x9b  code/x9b/generations2.py   residual correlation (Supplementary Table S3)     outputs/x9l_snapshot/x9b
   x9e  code/x9e/gradient.py       gradient (Figure 2 data, Supplementary Table S4)  outputs/x9l_snapshot/x9e
@@ -36,11 +40,12 @@ WHAT PRODUCES WHAT (table and figure numbers refer to the JAMIA manuscript, draf
   x9h  code/x9h/complement.py     error floor, complement regression                outputs/x9l_snapshot/x9h
   x9i  code/x9i/chance.py         chance-corrected rescue                           outputs/x9l_snapshot/x9i
   x9k  code/x9k/depth.py          Table S9, below the top answer                    outputs/x9l_snapshot/x9k
-  x9m  code/x9m/review3.py        Tables 3, 4, S6, S7; calibrated benchmarks; randomised plurality policy;
+  x9m  code/x9m/review3.py        Tables 3, 4, S6, S7; calibrated benchmarks; randomized plurality policy;
                                   its B3t columns are the FIXED-OFFSET sensitivity  outputs/x9m
   x9n  code/x9n/review4.py        B3t with offsets re-solved in every resample (primary), Table S8   outputs/x9n
   figures     code/x9z/figures/figures.py      Figures 2, 3 and 4 (submitted images)     outputs/x9z
   fig_example code/x9z/figures/fig_example.py  Figure 1, worked example (submitted image) outputs/x9z
+  x10b        code/x10b/agreement.py           Supplementary Table S10, agreement between frontier pairs   outputs/x10b
           code/x9r, x9q and x9p figures.py: earlier versions, kept for the r7, r6 and r5 records
 Source columns for the figures are listed at the top of figures.py.
 
@@ -50,5 +55,7 @@ DATA AND PROVENANCE
   data/frontier_native_q2.jsonl, a filtered derivative with the records of a model outside this paper removed.
   data/frontier_openrouter_g2g.jsonl holds 7,377 attempt records: 7,110 successful responses and 267 failed attempts
   that were retried; no failure is unresolved.
+
+LICENSE: MIT, for the code. The case reports come from MedCaseReasoning and keep their original terms.
 
 MANIFEST.json lists the SHA-256 of every file in this bundle.
