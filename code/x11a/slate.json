@@ -1,0 +1,15 @@
+[
+ {
+  "label": "argon",
+  "provider": "openrouter",
+  "model": "google/gemini-4-argon",
+  "era": "2026",
+  "lineage": "google_gemini",
+  "price_in": 4.0,
+  "price_out": 20.0,
+  "reasoning": true,
+  "effort": "medium",
+  "max_out": 32000,
+  "base": null
+ }
+]

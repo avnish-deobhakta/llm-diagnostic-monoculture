@@ -24,7 +24,7 @@
 
 A second opinion is only worth having if it is reached independently of the first. We asked whether that holds when the second opinion is another language model. **Twenty-nine models** (3 frontier, 26 comparison) chose a diagnosis from a fixed option list for **300 published case reports** from [MedCaseReasoning](https://arxiv.org/abs/2505.11733), each revealed in stages, giving **2,070 case-steps**. Whenever two models were both wrong, we asked whether they chose the *same* wrong answer more often than the other models' wrong answers on that case-step would predict.
 
-They did, and more so the better the models were. When two frontier models were both wrong, they picked the same wrong diagnosis **75.4%** of the time against **59.9%** expected (**excess agreement 0.155**; 95% CI, 0.112 to 0.197). Across the 26 comparison models, agreement with the frontier's wrong answers **rose with accuracy** (slope 0.86; R² 0.83). A three-model vote of the frontier models fell short of what independent errors would give, and the other models corrected a frontier error no more often than guessing among the remaining options would.
+They did, and more so the better the models were. When two frontier models were both wrong, they picked the same wrong diagnosis **74.7%** of the time against **59.8%** expected (**excess agreement 0.149**; 95% CI, 0.104 to 0.194). Across the 26 comparison models, agreement with the frontier's wrong answers **rose with accuracy** (slope 0.78; R² 0.82). A three-model vote of the frontier models fell short of what independent errors would give, and the other models corrected a frontier error no more often than guessing among the remaining options would.
 
 <p align="center">
   <img src="figures/fig2_agreement_by_accuracy.png" alt="Excess agreement with the frontier models' wrong answers, by model accuracy" width="760">
@@ -38,16 +38,16 @@ They did, and more so the better the models were. When two frontier models were 
 
 | Finding | Estimate (95% CI) |
 | :--- | :---: |
-| **Frontier pairs, both wrong: same wrong option** (observed against expected) | **75.4%** against 59.9% |
-| &nbsp;&nbsp;&nbsp;&nbsp;Excess agreement, frontier pairs | **0.155** (0.112 to 0.197) |
-| &nbsp;&nbsp;&nbsp;&nbsp;Excess agreement, other 2026 pairs from different model families | 0.039 (0.008 to 0.069) |
-| **Excess agreement against accuracy**, 26 comparison models (slope; R² 0.83) | **0.86** (0.68 to 1.07) |
-| **Frontier panel vote** against independent errors, difficulty-adjusted (B3c) | -0.013 (-0.021 to -0.006) |
-| &nbsp;&nbsp;&nbsp;&nbsp;Same, stratified benchmark (B3s) | -0.035 (-0.045 to -0.025) |
-| **Rescue:** a comparison model is right when the frontier panel is wrong | 20.3% (21.9% by even guessing) |
-| **Attraction:** a comparison model that is also wrong picks the frontier's wrong answer | 55.0% (28.7% by even guessing) |
-| **Two frontier models agree** on the full case | 82.7% to 85.7% of cases |
-| &nbsp;&nbsp;&nbsp;&nbsp;Their agreed answer is correct | 86.8% to 91.8% |
+| **Frontier pairs, both wrong: same wrong option** (observed against expected) | **74.7%** against 59.8% |
+| &nbsp;&nbsp;&nbsp;&nbsp;Excess agreement, frontier pairs | **0.149** (0.104 to 0.194) |
+| &nbsp;&nbsp;&nbsp;&nbsp;Excess agreement, other 2026 pairs from different model families | 0.022 (-0.010 to 0.053) |
+| **Excess agreement against accuracy**, 26 comparison models (slope; R² 0.82) | **0.78** (0.61 to 0.98) |
+| **Frontier panel vote** against independent errors, difficulty-adjusted (B3c) | -0.021 (-0.030 to -0.013) |
+| &nbsp;&nbsp;&nbsp;&nbsp;Same, stratified benchmark (B3s) | -0.042 (-0.054 to -0.031) |
+| **Rescue:** a comparison model is right when the frontier panel is wrong | 20.8% (21.7% by even guessing) |
+| **Attraction:** a comparison model that is also wrong picks the frontier's wrong answer | 50.4% (28.3% by even guessing) |
+| **Two frontier models agree** on the full case | 85.0% to 87.0% of cases |
+| &nbsp;&nbsp;&nbsp;&nbsp;Their agreed answer is correct | 90.6% to 92.0% |
 
 All intervals come from a case bootstrap (300 cases resampled with replacement, 2,000 resamples), so the steps of a case stay together. The analyses are exploratory and were not pre-registered; the cases, option lists, prompt, and scoring code come from a pre-registered companion study ([OSF u7a2s](https://osf.io/u7a2s)).
 
@@ -85,10 +85,12 @@ Each case report is revealed in stages: its first 1, 2, 3, 4, 6, and 8 sentences
 
 | Group | Models |
 | :--- | :--- |
-| **Frontier (3)**, fixed before any data were collected | Fable (`claude-fable-5-1`, Anthropic) · Astra (`gpt-6-astra`, OpenAI) · Argon (`gemini-3.1-pro-preview`, Google) |
+| **Frontier (3)**, fixed before any data were collected | Fable (`claude-fable-5-1`, Anthropic) · Astra (`gpt-6-astra`, OpenAI) · Argon (`gemini-4-argon`, Google) |
 | **Comparison (26)**, released 2024 to 2026, eight model families | GPT-4o, GPT-4o mini, GPT-4.1, GPT-5 · Claude Sonnet 4.5 · Gemini 2.5 Pro · Llama 3.1 8B, Llama 3.1 70B, Llama 4 Maverick · Qwen 2.5 72B, Qwen 3 235B, Qwen 3.8 Max · Mistral Large 2402, Mistral Large 2407, Mistral Medium 3.1, Mistral Small 24B, Mistral Large 4 · Mixtral 8x22B · DeepSeek V3, DeepSeek V3.1, DeepSeek V4 Pro · Gemma 2 27B, Gemma 3 27B, Gemma 4 31B · Aion (Llama 3.1 8B fine-tune) · Dolphin (Mistral Small 24B fine-tune) |
 
 Each frontier model was run twice with the same settings: once through its developer's own API (the first run) and once through OpenRouter with the comparison models' code (the second run). Results use the second run; the first run serves as replication.
+
+> **Correction, December 12, 2026 (release r12).** Releases up to r11 used Gemini 3.1 Pro preview in place of Gemini 4 Argon in the second run: the identifier had been set by naming convention and checked only for availability. Argon was rerun with the correct model and every analysis repeated. The conclusions are unchanged; the numbers on this page are the corrected ones (excess agreement was 0.155, now 0.149; slope was 0.86, now 0.78). The earlier results are kept in the release as a labeled sensitivity analysis (`sensitivity_gemini31pro/`). Details are in [`README.txt`](README.txt) and [`PROVENANCE.md`](PROVENANCE.md).
 
 ## Repository layout
 
@@ -97,13 +99,13 @@ Each frontier model was run twice with the same settings: once through its devel
 | [`run_all.sh`](run_all.sh) | One command that regenerates every table and figure from the per-item records |
 | [`code/s3/`](code/s3) | `analyze2.py`, the scorer registered with the companion study (unchanged) |
 | [`code/x9l/`](code/x9l), [`code/x9m/`](code/x9m), [`code/x9n/`](code/x9n) | Three-model panels and independence benchmarks B1 to B3 (Tables 3 and 4; Supplementary Tables S6 to S8) |
-| [`code/x9f/`](code/x9f) | Same-wrong-answer agreement and second readers (Tables 1 and 2; Supplementary Table S2) |
+| [`code/x9f/`](code/x9f) | Same-wrong-answer agreement, second readers, and agreement across runs (Tables 1 and 2; Supplementary Tables S2 and S5) |
 | [`code/x9e/`](code/x9e) | Excess agreement against accuracy (Figure 2 data; Supplementary Table S4) |
 | [`code/x9b/`](code/x9b), [`code/x9h/`](code/x9h), [`code/x9i/`](code/x9i), [`code/x9k/`](code/x9k) | Residual correlation, error floor, chance-corrected rescue, and analyses below the top answer (Supplementary Tables S3 and S9) |
 | [`code/x10b/`](code/x10b) | Agreement and disagreement between frontier pairs (Supplementary Table S10) |
 | [`code/x10d/`](code/x10d), [`prompts/`](prompts) | The system message and user prompt every model received, one fully rendered example, and a table of each model's identifier, provider, settings, and call dates |
-| [`code/x9z/figures/`](code/x9z/figures) | `fig_example.py` (Figure 1) and `figures.py` (Figures 2 to 4) |
-| `code/x9/`, `code/g2f/`, `code/x9g/`, `code/x9p/` to `code/x9r/` | Shared helpers, the model list (`slate.json`), and archived earlier versions kept so that earlier releases can be regenerated |
+| [`code/x12/figures/`](code/x12/figures) | `fig_example.py` (Figure 1) and `figures.py` (Figures 2 to 4) |
+| `code/x9/`, `code/g2f/`, `code/x11a/`, `code/x9g/`, `code/x9p/` to `code/x9z/` | Shared helpers, the model lists (`slate.json`), and archived earlier versions kept so that earlier releases can be regenerated |
 | [`figures/`](figures) | The four manuscript figures as drawn by the scripts above |
 | [`README.txt`](README.txt) | Release notes: which script produces which table and figure |
 | [`PROVENANCE.md`](PROVENANCE.md), [`MANIFEST.json`](MANIFEST.json) | Where each data file comes from, and the SHA-256 of every file in the full release bundle |
@@ -122,7 +124,7 @@ STEPS="x10b" bash run_all.sh       # a single step (here Supplementary Table S10
 STEPS="prompts" bash run_all.sh    # writes the prompt files and the model settings table (seconds)
 ```
 
-`run_all.sh` expects the records in `data/` and writes to `rerun/<step>/`. The records and the shipped outputs are **not in this repository**: they are deposited separately on Zenodo with a DOI (the link will be added here when the deposit is published), as release bundle r11 (`review_bundle_r11.zip`, SHA-256 `4904b3c8a70a88ca684a93fea6619fddbdfc6a3caa56361db0789b3d117f52d2`). This repository is that bundle without `data/` and `outputs/`; `MANIFEST.json` lists the SHA-256 of every file in it, so a copy of the bundle can be checked against this code.
+`run_all.sh` expects the records in `data/` and writes to `rerun/<step>/`. The records and the shipped outputs are **not in this repository**: they are deposited separately on Zenodo with a DOI (the link will be added here when the deposit is published), as release bundle r12 (`review_bundle_r12.zip`, SHA-256 `6f4c0077f669eefdb6b6652fbe670b822e8227049e62b76e8bee0230cf60322e`). This repository is that bundle without `data/` and `outputs/`; `MANIFEST.json` lists the SHA-256 of every file in it, so a copy of the bundle can be checked against this code.
 
 ## Data and licenses
 

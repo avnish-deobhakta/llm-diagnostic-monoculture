@@ -1,5 +1,6 @@
 data/
 outputs/
+sensitivity_gemini31pro/
 rerun*/
 check_figures/
 check_x10b/
