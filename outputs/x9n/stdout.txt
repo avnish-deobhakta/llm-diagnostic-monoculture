@@ -1,0 +1,272 @@
+== x9n  (22:13:56 UTC)
+   B3t resample 0/2000; largest member-accuracy gap so far 1.38e-17 (103s)
+   B3t resample 250/2000; largest member-accuracy gap so far 2.47e-17 (1482s)
+   B3t resample 500/2000; largest member-accuracy gap so far 2.47e-17 (2966s)
+   B3t resample 750/2000; largest member-accuracy gap so far 2.62e-17 (4324s)
+   B3t resample 1000/2000; largest member-accuracy gap so far 2.62e-17 (5518s)
+   B3t resample 1250/2000; largest member-accuracy gap so far 2.62e-17 (6539s)
+   B3t resample 1500/2000; largest member-accuracy gap so far 3.52e-17 (7542s)
+   B3t resample 1750/2000; largest member-accuracy gap so far 3.52e-17 (8542s)
+
+R4.2 B3t: {
+ "results": {
+  "b3t": {
+   "label": "B3t, offsets re-solved in every resample",
+   "slope_all": {
+    "estimate": -0.0033937900066631473,
+    "ci95": [
+     -0.03188774236057747,
+     0.022791616079440923
+    ]
+   },
+   "slope_no_frontier": {
+    "estimate": -0.0230568632319991,
+    "ci95": [
+     -0.05863931488064004,
+     0.008329031592582938
+    ]
+   },
+   "frontier_gap": {
+    "estimate": -0.021299754900847012,
+    "ci95": [
+     -0.0303120264904404,
+     -0.012946779881444943
+    ]
+   },
+   "resid_no_frontier_linear_extrapolated": {
+    "estimate": -0.02113352361050001,
+    "ci95": [
+     -0.03239784382248089,
+     -0.010109227975366303
+    ]
+   },
+   "resid_no_frontier_quadratic_extrapolated": {
+    "estimate": -0.0283747197212356,
+    "ci95": [
+     -0.04398959309878081,
+     -0.013383000998176898
+    ]
+   },
+   "resid_all_other_triples_linear_interpolated": {
+    "estimate": -0.026325744522744478,
+    "ci95": [
+     -0.036565759273756195,
+     -0.016489486918160982
+    ]
+   },
+   "frontier_minus_local_window_mean": {
+    "estimate": -0.0220052171676442,
+    "ci95": [
+     -0.03155056004233695,
+     -0.013403685838167518
+    ]
+   }
+  },
+  "b3t_fixed": {
+   "label": "B3t, full-data offsets held fixed (fixed-benchmark sensitivity)",
+   "slope_all": {
+    "estimate": -0.0033937900066631473,
+    "ci95": [
+     -0.07039482664672574,
+     0.07134138001790358
+    ]
+   },
+   "slope_no_frontier": {
+    "estimate": -0.0230568632319991,
+    "ci95": [
+     -0.10959131569651118,
+     0.06907575076997217
+    ]
+   },
+   "frontier_gap": {
+    "estimate": -0.021299754900847012,
+    "ci95": [
+     -0.04098209758879644,
+     -0.0009354736548989874
+    ]
+   },
+   "resid_no_frontier_linear_extrapolated": {
+    "estimate": -0.02113352361050001,
+    "ci95": [
+     -0.052442170110932294,
+     0.007758538280268661
+    ]
+   },
+   "resid_no_frontier_quadratic_extrapolated": {
+    "estimate": -0.0283747197212356,
+    "ci95": [
+     -0.05963774490252857,
+     0.008781777033832407
+    ]
+   },
+   "resid_all_other_triples_linear_interpolated": {
+    "estimate": -0.026325744522744478,
+    "ci95": [
+     -0.04692747731052033,
+     -0.010234990465716798
+    ]
+   },
+   "frontier_minus_local_window_mean": {
+    "estimate": -0.0220052171676442,
+    "ci95": [
+     -0.038520369807141644,
+     -0.0050828022047678546
+    ]
+   }
+  }
+ },
+ "frontier_agreement": {
+  "largest_per_resample_difference_frontier_gap_B3c_vs_B3t": 2.220446049250313e-16,
+  "full_data_difference_frontier_gap_B3c_vs_B3t": 0.0,
+  "frontier_gap_B3c_recomputed": {
+   "estimate": -0.021299754900847012,
+   "ci95": [
+    -0.030312026490440395,
+    -0.012946779881444943
+   ]
+  },
+  "largest_member_accuracy_gap_after_newton_full": 1.0531759917392789e-17,
+  "largest_member_accuracy_gap_after_newton_resamples": 3.5227701326727825e-17,
+  "newton_iterations_per_resample": 4
+ }
+}
+
+R4.3 Attraction: {
+ "expected_panel_errors": 673.6666666666666,
+ "three_way_ties": 86,
+ "pooled_unconditional": {
+  "numerator": 6969.333333333333,
+  "denominator": 17473.666666666664,
+  "rate": 0.39884779000782133,
+  "reference_1_over_K": 0.21664584167922527,
+  "rate_minus_reference": {
+   "estimate": 0.18220194832859607,
+   "ci95": [
+    0.1439878306435483,
+    0.22152140818667065
+   ]
+  },
+  "field": 0.39884779000782145,
+  "rate_minus_field": {
+   "estimate": -1.1102230246251565e-16,
+   "ci95": [
+    -1.1102230246251565e-16,
+    0.0
+   ]
+  }
+ },
+ "pooled_conditional": {
+  "numerator": 6969.333333333333,
+  "denominator": 13834.999999999998,
+  "rate": 0.5037465365618601,
+  "reference_1_over_Km1": 0.2830943489309951,
+  "rate_minus_reference": {
+   "estimate": 0.22065218763086497,
+   "ci95": [
+    0.17681832188136182,
+    0.26340068630677665
+   ]
+  },
+  "field": 0.5037465365618601,
+  "rate_minus_field": {
+   "estimate": 0.0,
+   "ci95": [
+    -1.1102230246251565e-16,
+    1.1102230246251565e-16
+   ]
+  }
+ },
+ "column_sums_check": {
+  "cond_numerator": 6969.333333333332,
+  "cond_denominator": 13834.999999999998,
+  "uncond_numerator": 6969.333333333332,
+  "uncond_denominator": 17473.666666666668
+ },
+ "excluded_no_eligible_peer": {
+  "conditional_pairs": 1,
+  "conditional_w_mass": 1.0,
+  "unconditional_pairs": 0,
+  "unconditional_w_mass": 0.0
+ },
+ "seven_most_accurate": [
+  {
+   "model": "qwen3.8-max-0902",
+   "accuracy": 0.6643734643734643,
+   "cond_minus_field": 0.10390282399733508,
+   "cond_minus_field_lo": 0.04162645674238768,
+   "cond_minus_field_hi": 0.16252705143050813
+  },
+  {
+   "model": "gpt-5-2025-08-07",
+   "accuracy": 0.6,
+   "cond_minus_field": 0.15066561911907228,
+   "cond_minus_field_lo": 0.1077403922016232,
+   "cond_minus_field_hi": 0.19333845132600025
+  },
+  {
+   "model": "mistral-large-4",
+   "accuracy": 0.5962190984003878,
+   "cond_minus_field": 0.11632190326542191,
+   "cond_minus_field_lo": 0.06634225188357117,
+   "cond_minus_field_hi": 0.16574722780544632
+  },
+  {
+   "model": "gemini-2.5-pro",
+   "accuracy": 0.5859903381642512,
+   "cond_minus_field": 0.11820672824178624,
+   "cond_minus_field_lo": 0.0787537807762274,
+   "cond_minus_field_hi": 0.15834446541594935
+  },
+  {
+   "model": "deepseek-v4-pro-0813",
+   "accuracy": 0.5515239477503628,
+   "cond_minus_field": 0.13213017754148126,
+   "cond_minus_field_lo": 0.09521433613802356,
+   "cond_minus_field_hi": 0.17035874620668434
+  },
+  {
+   "model": "gpt-4.1-2025-04-14",
+   "accuracy": 0.5362318840579711,
+   "cond_minus_field": 0.008493763687575706,
+   "cond_minus_field_lo": -0.028212602346854663,
+   "cond_minus_field_hi": 0.04237487090736934
+  },
+  {
+   "model": "claude-sonnet-4.5",
+   "accuracy": 0.533816425120773,
+   "cond_minus_field": 0.0894652875654195,
+   "cond_minus_field_lo": 0.04439207656558004,
+   "cond_minus_field_hi": 0.13319445148649195
+  }
+ ]
+}
+ accuracy_rank                  model  accuracy  uncond_numerator  uncond_denominator  uncond_rate  cond_numerator  cond_denominator  cond_rate  cond_reference_1_over_Km1  cond_minus_field  cond_minus_field_lo  cond_minus_field_hi  conditional_pairs_without_eligible_peer
+             1       qwen3.8-max-0902    0.6644          283.3333            654.0000       0.4332        283.3333          452.6667     0.6259                     0.2906            0.1039               0.0416               0.1625                                        0
+             2       gpt-5-2025-08-07    0.6000          362.0000            673.6667       0.5374        362.0000          544.0000     0.6654                     0.2843            0.1507               0.1077               0.1933                                        0
+             3        mistral-large-4    0.5962          322.0000            668.0000       0.4820        322.0000          509.6667     0.6318                     0.2887            0.1163               0.0663               0.1657                                        0
+             4         gemini-2.5-pro    0.5860          327.6667            673.6667       0.4864        327.6667          510.0000     0.6425                     0.2846            0.1182               0.0788               0.1583                                        0
+             5   deepseek-v4-pro-0813    0.5515          356.6667            672.6667       0.5302        356.6667          547.0000     0.6520                     0.2846            0.1321               0.0952               0.1704                                        0
+             6     gpt-4.1-2025-04-14    0.5362          270.3333            673.6667       0.4013        270.3333          525.3333     0.5146                     0.2817            0.0085              -0.0282               0.0424                                        0
+             7      claude-sonnet-4.5    0.5338          320.0000            673.6667       0.4750        320.0000          534.6667     0.5985                     0.2853            0.0895               0.0444               0.1332                                        0
+             8            gemma-4-31b    0.5225          301.6667            672.6667       0.4485        301.6667          500.3333     0.6029                     0.2874            0.0845               0.0377               0.1316                                        0
+             9       llama-4-maverick    0.4705          235.6667            673.6667       0.3498        235.6667          527.3333     0.4469                     0.2850           -0.0549              -0.0960              -0.0153                                        0
+            10     mistral-large-2402    0.4652          256.0000            673.6667       0.3800        256.0000          542.6667     0.4717                     0.2831           -0.0267              -0.0649               0.0118                                        0
+            11     mistral-large-2407    0.4609          257.6667            673.6667       0.3825        257.6667          544.3333     0.4734                     0.2833           -0.0261              -0.0613               0.0102                                        0
+            12        qwen3-235b-2507    0.4546          270.6667            673.6667       0.4018        270.6667          542.0000     0.4994                     0.2863           -0.0101              -0.0412               0.0237                                        0
+            13      gpt-4o-2024-08-06    0.4459          274.3333            673.6667       0.4072        274.3333          554.0000     0.4952                     0.2828           -0.0065              -0.0348               0.0243                                        0
+            14     mistral-medium-3.1    0.4367          307.3333            673.6667       0.4562        307.3333          552.6667     0.5561                     0.2839            0.0594               0.0233               0.0962                                        0
+            15 deepseek-v3.1-terminus    0.4319          263.6667            673.6667       0.3914        263.6667          536.3333     0.4916                     0.2846           -0.0136              -0.0476               0.0202                                        0
+            16          llama-3.1-70b    0.4087          255.6667            673.6667       0.3795        255.6667          528.0000     0.4842                     0.2827           -0.0139              -0.0475               0.0205                                        0
+            17       deepseek-v3-1226    0.4048          294.0000            673.6667       0.4364        294.0000          568.3333     0.5173                     0.2795            0.0181              -0.0141               0.0538                                        0
+            18           qwen-2.5-72b    0.3884          247.3333            673.6667       0.3671        247.3333          535.3333     0.4620                     0.2848           -0.0377              -0.0778               0.0045                                        0
+            19          mixtral-8x22b    0.3867          259.0000            673.6667       0.3845        259.0000          572.3333     0.4525                     0.2780           -0.0384              -0.0748              -0.0008                                        0
+            20 mistral-small-24b-2501    0.3768          237.0000            673.6667       0.3518        237.0000          536.3333     0.4419                     0.2812           -0.0603              -0.0990              -0.0224                                        0
+            21    dolphin-mistral-24b    0.3667          234.6667            673.6667       0.3483        234.6667          547.3333     0.4287                     0.2811           -0.0643              -0.0970              -0.0342                                        0
+            22 gpt-4o-mini-2024-07-18    0.3546          230.0000            673.6667       0.3414        230.0000          530.3333     0.4337                     0.2834           -0.0685              -0.1039              -0.0342                                        0
+            23            gemma-3-27b    0.3512          252.6667            673.6667       0.3751        252.6667          552.6667     0.4572                     0.2761           -0.0331              -0.0747               0.0099                                        0
+            24            gemma-2-27b    0.3386          205.3333            673.6667       0.3048        205.3333          544.6667     0.3770                     0.2805           -0.1183              -0.1575              -0.0802                                        0
+            25           llama-3.1-8b    0.3309          181.3333            673.6667       0.2692        181.3333          516.6667     0.3510                     0.2809           -0.1413              -0.1857              -0.0936                                        1
+            26   aion-rp-llama-3.1-8b    0.3007          163.3333            659.3333       0.2477        163.3333          480.0000     0.3403                     0.2779           -0.1570              -0.2170              -0.0905                                        0
+
+Done in 9535s
+done: /content/x11b_rerun

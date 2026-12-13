@@ -1,0 +1,187 @@
+== x9e  (20:51:08 UTC)
+2070 items, 29 models
+leave-pair-out scored 310842 of 311126 double-miss items
+
+Group means, leave-pair-out null beside the self-inclusive one:
+                        curve  group  n_pairs  same_wrong_rate  null_lpo  excess_self  excess_lpo  excess_lo  excess_hi
+           cross_lab_same_era   2024       40            0.661     0.600        0.057       0.061      0.048      0.075
+           cross_lab_same_era   2025       61            0.615     0.609        0.005       0.006     -0.004      0.016
+           cross_lab_same_era   2026       21            0.645     0.605        0.047       0.040      0.009      0.071
+  cross_lab_2026_non_frontier   2026       18            0.628     0.607        0.029       0.022     -0.010      0.053
+          within_lab_same_era    all        9            0.670     0.601        0.065       0.068      0.055      0.081
+                  shared_base    all        2            0.581     0.605       -0.001      -0.028     -0.054     -0.004
+          frontier_trio_pairs   2026        3            0.747     0.598        0.159       0.149      0.104      0.194
+cross_lab_by_accuracy_tercile   weak      114            0.604     0.601        0.003       0.003     -0.008      0.013
+cross_lab_by_accuracy_tercile    mid      121            0.589     0.607       -0.019      -0.018     -0.026     -0.011
+cross_lab_by_accuracy_tercile strong      123            0.573     0.604       -0.028      -0.031     -0.049     -0.014
+
+Weak end: {
+ "weak": {
+  "n_pairs": 114,
+  "estimate": 0.002500820878364453,
+  "ci95": [
+   -0.008357264149880772,
+   0.01333911723743254
+  ]
+ },
+ "mid": {
+  "n_pairs": 121,
+  "estimate": -0.018492254773227003,
+  "ci95": [
+   -0.025785228073779788,
+   -0.010975744481648765
+  ]
+ },
+ "strong": {
+  "n_pairs": 123,
+  "estimate": -0.031187107048048664,
+  "ci95": [
+   -0.04945077589124923,
+   -0.013707568754027958
+  ]
+ },
+ "weak_minus_mid": {
+  "estimate": 0.020993075651591454,
+  "ci95": [
+   0.0055250109539778615,
+   0.03630067992766967
+  ]
+ },
+ "weak_minus_strong": {
+  "estimate": 0.03368792792641312,
+  "ci95": [
+   0.006673603400949684,
+   0.061932334208950716
+  ]
+ },
+ "reliability": {
+  "weak": {
+   "n_pairs": 114,
+   "half_half_r": 0.9671801201555603,
+   "spearman_brown": 0.9833162812555037,
+   "sd_across_splits": 0.007447729433832326
+  },
+  "mid": {
+   "n_pairs": 121,
+   "half_half_r": 0.9419919464417219,
+   "spearman_brown": 0.9701296116780683,
+   "sd_across_splits": 0.012182179710881957
+  },
+  "strong": {
+   "n_pairs": 123,
+   "half_half_r": 0.8879799690513894,
+   "spearman_brown": 0.9406667269860417,
+   "sd_across_splits": 0.02574987770391008
+  }
+ },
+ "jackknife": {
+  "weak": {
+   "full": 0.002500820878364453,
+   "min_leave_one_model_out": -0.009705505658754405,
+   "max_leave_one_model_out": 0.04576751478679537,
+   "most_influential_model": "aion-rp-llama-3.1-8b",
+   "value_without_it": 0.04576751478679537
+  },
+  "mid": {
+   "full": -0.018492254773227003,
+   "min_leave_one_model_out": -0.03313756775206589,
+   "max_leave_one_model_out": -0.005597996121731873,
+   "most_influential_model": "gpt-4.1-2025-04-14",
+   "value_without_it": -0.03313756775206589
+  },
+  "strong": {
+   "full": -0.031187107048048664,
+   "min_leave_one_model_out": -0.04767453644045442,
+   "max_leave_one_model_out": -0.01941848542575696,
+   "most_influential_model": "gemini-2.5-pro",
+   "value_without_it": -0.04767453644045442
+  }
+ }
+}
+
+Gradient: {
+ "n_models": 26,
+ "linear": {
+  "slope": 0.7821721263596023,
+  "intercept": -0.4467769755334061,
+  "r2": 0.8190053499846616,
+  "slope_ci95": [
+   0.6088950655409346,
+   0.9753455654054239
+  ],
+  "zero_crossing_accuracy": 0.5712003285169499,
+  "zero_ci95": [
+   0.524947806096969,
+   0.634707322345123
+  ]
+ },
+ "quadratic": {
+  "coef": [
+   -1.2054355699694117,
+   1.9249898148635938,
+   -0.7063662210988348
+  ],
+  "r2": 0.837608990158241,
+  "quad_term_ci95": [
+   -2.5525652885608014,
+   0.44705623501321295
+  ]
+ },
+ "jackknife_slope": {
+  "min": 0.7465472152977698,
+  "max": 0.8498169603917509
+ },
+ "sensitivity_drop_8b_and_qwen38max": {
+  "n": 23,
+  "slope": 0.7718018919781126
+ },
+ "split_half_slope": {
+  "mean": 0.7657740310052733,
+  "ci95": [
+   0.6159307347686211,
+   0.9349942591279431
+  ],
+  "naive_slope": 0.7821721263596023,
+  "splits": 200
+ },
+ "frontier_vs_line": {
+  "frontier_accuracy": 0.6663446054750403,
+  "observed_excess": 0.14884902425935362,
+  "predicted_by_line": 0.0744192014192564,
+  "residual": 0.07442982284009722,
+  "residual_ci95": [
+   0.027169172238411535,
+   0.13107214649012122
+  ]
+ }
+}
+
+Per model against the frontier trio:
+                 model  era  accuracy  excess     lo     hi
+  aion-rp-llama-3.1-8b 2025     0.301  -0.258 -0.306 -0.205
+          llama-3.1-8b 2024     0.331  -0.238 -0.276 -0.197
+           gemma-2-27b 2024     0.339  -0.202 -0.242 -0.160
+           gemma-3-27b 2025     0.351  -0.128 -0.173 -0.086
+gpt-4o-mini-2024-07-18 2024     0.355  -0.165 -0.206 -0.124
+   dolphin-mistral-24b 2025     0.367  -0.152 -0.190 -0.115
+mistral-small-24b-2501 2025     0.377  -0.158 -0.199 -0.116
+         mixtral-8x22b 2024     0.387  -0.136 -0.177 -0.096
+          qwen-2.5-72b 2024     0.388  -0.127 -0.171 -0.083
+      deepseek-v3-1226 2024     0.405  -0.075 -0.115 -0.036
+         llama-3.1-70b 2024     0.409  -0.105 -0.143 -0.068
+deepseek-v3.1-terminus 2025     0.432  -0.103 -0.141 -0.066
+    mistral-medium-3.1 2025     0.437  -0.044 -0.088 -0.002
+     gpt-4o-2024-08-06 2024     0.446  -0.093 -0.133 -0.054
+       qwen3-235b-2507 2025     0.455  -0.104 -0.143 -0.066
+    mistral-large-2407 2024     0.461  -0.117 -0.158 -0.076
+    mistral-large-2402 2024     0.465  -0.119 -0.160 -0.077
+      llama-4-maverick 2025     0.471  -0.137 -0.182 -0.095
+           gemma-4-31b 2026     0.522  -0.011 -0.060  0.036
+     claude-sonnet-4.5 2025     0.534  -0.010 -0.057  0.033
+    gpt-4.1-2025-04-14 2025     0.536  -0.073 -0.119 -0.029
+  deepseek-v4-pro-0813 2026     0.552   0.037 -0.005  0.076
+        gemini-2.5-pro 2025     0.586   0.025 -0.021  0.071
+       mistral-large-4 2026     0.596   0.006 -0.043  0.053
+      gpt-5-2025-08-07 2025     0.600   0.058  0.015  0.097
+      qwen3.8-max-0902 2026     0.664   0.016 -0.039  0.069
+done: /content/x11b_rerun

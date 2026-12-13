@@ -1,0 +1,72 @@
+== x9b  (20:57:40 UTC)
+2070 items, 29 models
+2PL discrimination: median 1.03, IQR [0.62, 1.63]
+
+Excess correlation by group (1PL as x9; 2PL; stratified with permutation null):
+                        curve  group  n_pairs  rho_1pl  rho_2pl  rho_strat  same_wrong_rate  same_wrong_ratio
+           cross_lab_same_era   2024       40    0.056    0.018      0.089            0.661             2.371
+           cross_lab_same_era   2025       61   -0.009   -0.007      0.036            0.615             2.190
+           cross_lab_same_era   2026       21    0.209    0.094      0.222            0.645             2.247
+          within_lab_same_era    all        9    0.158    0.136      0.179            0.670             2.403
+                  shared_base    all        2    0.250    0.191      0.211            0.581             2.123
+          frontier_trio_pairs   2026        3    0.420    0.289      0.435            0.747             2.638
+cross_lab_by_accuracy_tercile   weak      114    0.041    0.007      0.077            0.604             2.178
+cross_lab_by_accuracy_tercile    mid      121   -0.058   -0.020     -0.010            0.589             2.089
+cross_lab_by_accuracy_tercile strong      123    0.009    0.003      0.048            0.573             2.006
+
+Frontier triple among cross-lab 2026 triples: {
+ "rho_1pl": {
+  "frontier": 0.4199570650782419,
+  "rank": 1,
+  "of": 35,
+  "era_median": 0.2046996226847285
+ },
+ "rho_2pl": {
+  "frontier": 0.288639473322307,
+  "rank": 1,
+  "of": 35,
+  "era_median": 0.08553872991165702
+ },
+ "rho_strat": {
+  "frontier": 0.435221182366716,
+  "rank": 1,
+  "of": 35,
+  "era_median": 0.21940418691916308
+ }
+}
+
+Accuracy dependence (cross-lab pairs): {
+ "rho_1pl": {
+  "linear_slope": 0.07547184574453587,
+  "quadratic_fit": {
+   "intercept": -0.06746164067398477,
+   "linear": -0.14433679219615492,
+   "quadratic": 10.76129233274456
+  },
+  "min_of_parabola_at_accuracy": 0.4830720151738825
+ },
+ "rho_2pl": {
+  "linear_slope": 0.07435837101877041,
+  "quadratic_fit": {
+   "intercept": -0.027581159556316997,
+   "linear": -0.008656438157313318,
+   "quadratic": 4.064201652220291
+  },
+  "min_of_parabola_at_accuracy": 0.47743068232068775
+ },
+ "rho_strat": {
+  "linear_slope": 0.06637280507490256,
+  "quadratic_fit": {
+   "intercept": -0.018908369534712203,
+   "linear": -0.12829373315060622,
+   "quadratic": 9.53039673451478
+  },
+  "min_of_parabola_at_accuracy": 0.48309648623453283
+ }
+}
+
+Modal wrong answer concentration:
+       group  n_items  modal_wrong_share  null_uniform_wrong  ratio
+  weak_third     1654              0.728               0.483  1.508
+strong_third     1056              0.781               0.505  1.546
+done: /content/x11b_rerun

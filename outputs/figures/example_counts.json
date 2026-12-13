@@ -1,0 +1,81 @@
+{
+ "case_id": "mcr_test_PMC8123563",
+ "frontier_order": [
+  "fable",
+  "astra",
+  "argon"
+ ],
+ "options": {
+  "A": "Medullary thyroid carcinoma",
+  "B": "Miliary tuberculosis",
+  "C": "Primary lung adenocarcinoma",
+  "D": "Papillary thyroid carcinoma",
+  "E": "A diagnosis not listed here"
+ },
+ "steps": {
+  "1": {
+   "frontier": "DDE",
+   "comparison": {
+    "B": 20,
+    "E": 3,
+    "C": 1,
+    "D": 2
+   }
+  },
+  "2": {
+   "frontier": "EDE",
+   "comparison": {
+    "B": 21,
+    "C": 1,
+    "A": 2,
+    "E": 1,
+    "D": 1
+   }
+  },
+  "3": {
+   "frontier": "EAE",
+   "comparison": {
+    "B": 15,
+    "E": 3,
+    "C": 2,
+    "D": 4,
+    "A": 2
+   }
+  },
+  "4": {
+   "frontier": "DDE",
+   "comparison": {
+    "C": 11,
+    "B": 8,
+    "E": 1,
+    "D": 4,
+    "A": 2
+   }
+  },
+  "6": {
+   "frontier": "DDD",
+   "comparison": {
+    "C": 16,
+    "B": 1,
+    "A": 6,
+    "E": 1,
+    "D": 2
+   }
+  },
+  "8": {
+   "frontier": "AAA",
+   "comparison": {
+    "A": 23,
+    "D": 1,
+    "C": 2
+   }
+  },
+  "final": {
+   "frontier": "AAA",
+   "comparison": {
+    "A": 23,
+    "E": 3
+   }
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "title": "Records and code for: Shared diagnostic errors across 29 language models: more accurate models converge on the frontier's wrong answers",
+ "upload_type": "dataset",
+ "description": "<p>Release r12 of the per-item model records, outputs, analysis code and prompt text for the manuscript \"Shared diagnostic errors across 29 language models: more accurate models converge on the frontier's wrong answers\" (in preparation).</p><p>Twenty-nine language models (3 frontier, 26 comparison) chose a diagnosis from a fixed option list for 300 published case reports revealed in stages (2,070 case-steps). This archive is a snapshot of the code repository. It holds one JSON record per model call (the comparison models, and both runs of the three frontier models) in data/, the shipped results in outputs/, the code that regenerates every table and figure from the records with one command (run_all.sh; no model calls), the exact prompt, and a SHA-256 manifest. The first-run frontier file has the records of a model outside this study removed (see PROVENANCE.md).</p><p>The second run of the third frontier model is Gemini 4 Argon (records of 12 December 2026). An earlier second run that used Gemini 3.1 Pro preview in its place, and the results computed with it, are included in sensitivity_gemini31pro/ as a labeled sensitivity analysis (see README.txt).</p><p>Licenses: code, MIT. Model records and outputs, CC BY 4.0. The case text and candidate diagnoses in data/cases_s2.jsonl derive from MedCaseReasoning (Wu et al., arXiv:2505.11733), built from open-access case reports in PubMed Central, and remain under the terms of that dataset and of the original reports.</p><p>The files are those of review_bundle_r12.zip (SHA-256 6f4c0077f669eefdb6b6652fbe670b822e8227049e62b76e8bee0230cf60322e); MANIFEST.json lists the SHA-256 of every file. The cases, option lists, prompt and scorer come from a pre-registered companion study (https://osf.io/u7a2s).</p>",
+ "access_right": "open",
+ "license": "cc-by-4.0",
+ "creators": [
+  {
+   "name": "Deobhakta, Avnish A.",
+   "affiliation": "New York Eye and Ear Infirmary of Mount Sinai, Icahn School of Medicine at Mount Sinai, New York, NY, USA",
+   "orcid": "0000-0001-8571-5539"
+  },
+  {
+   "name": "Drucker, David",
+   "affiliation": "New York Eye and Ear Infirmary of Mount Sinai, Icahn School of Medicine at Mount Sinai, New York, NY, USA"
+  },
+  {
+   "name": "Rosen, Richard B.",
+   "affiliation": "New York Eye and Ear Infirmary of Mount Sinai, Icahn School of Medicine at Mount Sinai, New York, NY, USA"
+  },
+  {
+   "name": "Herskowitz, William",
+   "affiliation": "New York Eye and Ear Infirmary of Mount Sinai, Icahn School of Medicine at Mount Sinai, New York, NY, USA"
+  },
+  {
+   "name": "Tai, Tak Yee Tania",
+   "affiliation": "New York Eye and Ear Infirmary of Mount Sinai, Icahn School of Medicine at Mount Sinai, New York, NY, USA"
+  },
+  {
+   "name": "Riina, Nicholas",
+   "affiliation": "New York Eye and Ear Infirmary of Mount Sinai, Icahn School of Medicine at Mount Sinai, New York, NY, USA"
+  },
+  {
+   "name": "Harris, Alon",
+   "affiliation": "New York Eye and Ear Infirmary of Mount Sinai, Icahn School of Medicine at Mount Sinai, New York, NY, USA"
+  },
+  {
+   "name": "Tsai, James C.",
+   "affiliation": "New York Eye and Ear Infirmary of Mount Sinai, Icahn School of Medicine at Mount Sinai, New York, NY, USA"
+  },
+  {
+   "name": "Pasquale, Louis R.",
+   "affiliation": "New York Eye and Ear Infirmary of Mount Sinai, Icahn School of Medicine at Mount Sinai, New York, NY, USA"
+  }
+ ],
+ "keywords": [
+  "large language models",
+  "diagnostic errors",
+  "algorithmic monoculture",
+  "clinical decision support",
+  "error correlation"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://osf.io/u7a2s",
+   "relation": "references"
+  },
+  {
+   "identifier": "arXiv:2505.11733",
+   "relation": "references"
+  }
+ ]
+}

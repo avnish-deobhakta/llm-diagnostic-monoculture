@@ -1,0 +1,12 @@
+== x10b  (21:14:28 UTC)
+case-steps 2070 | cases 300 | final-step rows 300
+== all case-steps
+  Fable-Astra (n=2070): agree 75.3 (72.4 to 78.2) | shared answer correct if agree 78.4 (74.6 to 82.2) | if disagree: Fable wrong 75.0 (69.1 to 80.3), Astra wrong 48.8 (42.6 to 55.9), both wrong 23.8 (18.8 to 29.0)
+  Fable-Argon (n=2070): agree 76.9 (74.1 to 79.5) | shared answer correct if agree 72.8 (68.6 to 76.8) | if disagree: Fable wrong 60.1 (53.4 to 67.0), Argon wrong 69.7 (63.9 to 75.1), both wrong 29.9 (23.9 to 35.5)
+  Astra-Argon (n=2070): agree 75.3 (72.2 to 78.3) | shared answer correct if agree 76.8 (72.6 to 80.7) | if disagree: Astra wrong 43.8 (37.5 to 50.7), Argon wrong 79.1 (73.3 to 83.9), both wrong 22.9 (17.5 to 28.0)
+== final step
+  Fable-Astra (n=300): agree 85.7 (81.7 to 89.7) | shared answer correct if agree 91.8 (88.2 to 95.0) | if disagree: Fable wrong 74.4 (60.5 to 87.5), Astra wrong 37.2 (22.4 to 52.2), both wrong 11.6 (2.6 to 22.5)
+  Fable-Argon (n=300): agree 85.0 (80.7 to 89.0) | shared answer correct if agree 90.6 (86.8 to 94.0) | if disagree: Fable wrong 64.4 (50.0 to 78.6), Argon wrong 53.3 (38.1 to 67.5), both wrong 17.8 (7.3 to 29.4)
+  Astra-Argon (n=300): agree 87.0 (83.0 to 91.0) | shared answer correct if agree 92.0 (88.6 to 95.0) | if disagree: Astra wrong 41.0 (25.0 to 56.9), Argon wrong 69.2 (53.8 to 83.3), both wrong 10.3 (2.4 to 20.6)
+/content/x11b_rerun/x10b/agreement_value.csv
+done: /content/x11b_rerun

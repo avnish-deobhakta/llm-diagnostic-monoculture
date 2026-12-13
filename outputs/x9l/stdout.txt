@@ -1,0 +1,250 @@
+== x9l  (20:51:08 UTC)
+
+R2.2 Bridge table (snapshot: frontier g2g, comparison g2i):
+                 model  era          lineage                            pipeline  eligible  usable_initial  recovered_by_refill  missing_final  with_probabilities  top_only_fallback  accuracy_final
+              fable@or 2026 anthropic_claude              OpenRouter rerun (g2g)      2070            2070                    0              0                2070                  0           0.652
+              astra@or 2026       openai_gpt              OpenRouter rerun (g2g)      2070            2070                    0              0                2070                  0           0.717
+              argon@or 2026    google_gemini              OpenRouter rerun (g2g)      2070            2070                    0              0                2070                  0           0.630
+             fable@nat 2026 anthropic_claude          native SDK (registered q2)      2070            2070                    0              0                2070                  0           0.656
+             astra@nat 2026       openai_gpt          native SDK (registered q2)      2070            2070                    0              0                2070                  0           0.716
+             argon@nat 2026    google_gemini          native SDK (registered q2)      2070            2070                    0              0                2070                  0           0.631
+     gpt-4o-2024-08-06 2024       openai_gpt                      api.openai.com      2070            2070                    0              0                2070                  0           0.446
+gpt-4o-mini-2024-07-18 2024       openai_gpt                      api.openai.com      2070            2070                    0              0                2070                  0           0.355
+    mistral-large-2402 2024          mistral OpenRouter (data collection denied)      2070            2070                    0              0                2070                  0           0.465
+         mixtral-8x22b 2024          mistral OpenRouter (data collection denied)      2070            2069                    0              1                1920                149           0.387
+         llama-3.1-70b 2024       meta_llama OpenRouter (data collection denied)      2070            2070                    0              0                2070                  0           0.409
+          qwen-2.5-72b 2024     alibaba_qwen OpenRouter (data collection denied)      2070            2070                    0              0                2070                  0           0.388
+    mistral-large-2407 2024          mistral OpenRouter (data collection denied)      2070            2070                    0              0                2070                  0           0.461
+           gemma-2-27b 2024     google_gemma OpenRouter (data collection denied)      2070            2070                    0              0                2070                  0           0.339
+      deepseek-v3-1226 2024         deepseek OpenRouter (data collection denied)      2070            2070                    0              0                2066                  4           0.405
+    gpt-4.1-2025-04-14 2025       openai_gpt                      api.openai.com      2070            2070                    0              0                2070                  0           0.536
+      gpt-5-2025-08-07 2025       openai_gpt                      api.openai.com      2070            2070                    0              0                2070                  0           0.600
+     claude-sonnet-4.5 2025 anthropic_claude OpenRouter (data collection denied)      2070            2070                    0              0                2070                  0           0.534
+        gemini-2.5-pro 2025    google_gemini OpenRouter (data collection denied)      2070            2070                    0              0                2069                  1           0.586
+      llama-4-maverick 2025       meta_llama OpenRouter (data collection denied)      2070            2070                    0              0                2070                  0           0.471
+       qwen3-235b-2507 2025     alibaba_qwen OpenRouter (data collection denied)      2070            2070                    0              0                2070                  0           0.455
+deepseek-v3.1-terminus 2025         deepseek OpenRouter (data collection denied)      2070            2070                    0              0                2070                  0           0.432
+    mistral-medium-3.1 2025          mistral OpenRouter (data collection denied)      2070            2070                    0              0                2070                  0           0.437
+           gemma-3-27b 2025     google_gemma OpenRouter (data collection denied)      2070            2070                    0              0                2069                  1           0.351
+      qwen3.8-max-0902 2026     alibaba_qwen OpenRouter (data collection denied)      2070            1952                   83             35                1966                 69           0.664
+  deepseek-v4-pro-0813 2026         deepseek OpenRouter (data collection denied)      2070            2067                    0              3                2065                  2           0.552
+       mistral-large-4 2026          mistral OpenRouter (data collection denied)      2070            2035                   28              7                1988                 75           0.596
+           gemma-4-31b 2026     google_gemma OpenRouter (data collection denied)      2070            2069                    0              1                2050                 19           0.522
+          llama-3.1-8b 2024       meta_llama OpenRouter (data collection denied)      2070            2070                    0              0                2070                  0           0.331
+  aion-rp-llama-3.1-8b 2025       meta_llama OpenRouter (data collection denied)      2070            2032                    0             38                1915                117           0.301
+mistral-small-24b-2501 2025          mistral OpenRouter (data collection denied)      2070            2070                    0              0                2066                  4           0.377
+   dolphin-mistral-24b 2025          mistral OpenRouter (data collection denied)      2070            2070                    0              0                2070                  0           0.367
+   floor: {"confirmed_all_29_answered_all_wrong": 84, "unresolved_all_answering_wrong_some_missing": 4, "common_mask_case_steps": 1990, "confirmed_by_stage": {"early": 49, "middle": 33, "final": 2}}
+   pairwise frontier excess: {"full_snapshot": {"frontier": {"estimate": 0.14884902425935362, "ci95": [0.10410928387214181, 0.19402307271065114]}, "frontier_evaluable": 1512, "other_2026": {"estimate": 0.021666898291419396, "ci95": [-0.010321177995095488, 0.05264845318435024]}, "other_2026_evaluable": 9468, "difference": {"estimate": 0.1271821259679342, "ci95": [0.08866278395637803, 0.17077339639360412]}}, "common_mask": {"frontier": {"estimate": 0.14599623859451688, "ci95": [0.09904771047250975, 0.19203965635861725]}, "frontier_evaluable": 1420, "other_2026": {"estimate": 0.023499261233479323, "ci95": [-0.008995157236382353, 0.05507705595565886]}, "other_2026_evaluable": 9047, "difference": {"estimate": 0.12249697736103755, "ci95": [0.08290075068212921, 0.166893532812632]}}}
+
+R2.1 2PL fitted to 29 models: largest gap between observed and fitted accuracy 0.0663
+   triples: {"0": 1684, "1": 711, "2": 66, "3": 1} total 2462
+
+R2.1 Slopes on mean member accuracy (random tie-break; 95% case-bootstrap):
+  all_triples (n=2462, mean accuracy 0.331 to 0.681)
+     gain_vs_mean                           +0.115 (+0.060 to +0.160)
+     gain_vs_best                           -0.033 (-0.164 to +0.087)
+     obs_minus_B1                           -0.221 (-0.270 to -0.178)
+     obs_minus_B2                           -0.292 (-0.342 to -0.247)
+     obs_minus_B3                           -0.311 (-0.413 to -0.204)
+     majority_obs_minus_B0                  -0.338 (-0.388 to -0.292)
+     gain_vs_mean_best_tie_retrospective    +0.082 (+0.001 to +0.150)
+  no_frontier_member (n=1684, mean accuracy 0.331 to 0.623)
+     gain_vs_mean                           +0.069 (+0.007 to +0.119)
+     gain_vs_best                           -0.089 (-0.234 to +0.052)
+     obs_minus_B1                           -0.275 (-0.333 to -0.227)
+     obs_minus_B2                           -0.339 (-0.400 to -0.286)
+     obs_minus_B3                           -0.335 (-0.457 to -0.206)
+     majority_obs_minus_B0                  -0.364 (-0.422 to -0.308)
+     gain_vs_mean_best_tie_retrospective    +0.037 (-0.056 to +0.116)
+  excluding_frontier_triple (n=2461, mean accuracy 0.331 to 0.681)
+     gain_vs_mean                           +0.116 (+0.061 to +0.161)
+     gain_vs_best                           -0.034 (-0.165 to +0.087)
+     obs_minus_B1                           -0.221 (-0.270 to -0.177)
+     obs_minus_B2                           -0.291 (-0.342 to -0.246)
+     obs_minus_B3                           -0.311 (-0.413 to -0.204)
+     majority_obs_minus_B0                  -0.337 (-0.388 to -0.292)
+     gain_vs_mean_best_tie_retrospective    +0.083 (+0.002 to +0.151)
+
+   By quintile of mean member accuracy (all triples):
+ quintile  n_triples  mean_acc_min  mean_acc_max  n_with_frontier_members  gain_vs_mean  gain_vs_best  obs_minus_B1  obs_minus_B2  obs_minus_B3  majority_obs_minus_B0
+        1        493         0.331         0.424                        1         0.023        -0.042        -0.031         0.015         0.031                  0.039
+        2        492         0.424         0.461                       60         0.022        -0.089        -0.050        -0.005         0.015                  0.014
+        3        492         0.461         0.492                      153         0.023        -0.102        -0.061        -0.019         0.002                 -0.001
+        4        492         0.492         0.531                      222         0.031        -0.088        -0.065        -0.026        -0.009                 -0.008
+        5        493         0.531         0.681                      342         0.045        -0.053        -0.068        -0.034        -0.022                 -0.019
+
+   Frontier triple: {
+ "gain_vs_mean": {
+  "estimate": 0.008212560386473333,
+  "ci95": [
+   -0.0004819335200009933,
+   0.016405970716201708
+  ]
+ },
+ "gain_vs_best": {
+  "estimate": -0.04235104669887291,
+  "ci95": [
+   -0.06139579023625468,
+   -0.021465055953933165
+  ]
+ },
+ "obs_minus_B1": {
+  "estimate": -0.12023184631240025,
+  "ci95": [
+   -0.12843590532680055,
+   -0.1116788420408308
+  ]
+ },
+ "obs_minus_B2": {
+  "estimate": -0.09627139770813742,
+  "ci95": [
+   -0.10603003267721679,
+   -0.08596805698182747
+  ]
+ },
+ "obs_minus_B3": {
+  "estimate": -0.06970651487208268,
+  "ci95": [
+   -0.09040177184730423,
+   -0.04945004799464922
+  ]
+ },
+ "majority_obs_minus_B0": {
+  "estimate": -0.07813614441816408,
+  "ci95": [
+   -0.09023521266341245,
+   -0.06482435418521613
+  ]
+ },
+ "gain_vs_mean_best_tie_retrospective": {
+  "estimate": 0.016264090177133594,
+  "ci95": [
+   0.006614717541734696,
+   0.025567119864334013
+  ]
+ },
+ "mean_acc": 0.6663446054750403,
+ "best_acc": 0.7169082125603865,
+ "obs_plurality_random_tie": 0.6745571658615136,
+ "obs_plurality_best_tie_retrospective": 0.6826086956521739,
+ "obs_majority_correct": 0.6628019323671498,
+ "B0_binary_majority": 0.7409380767853139,
+ "B1_plurality_uniform_wrong": 0.7947890121739138,
+ "B2_plurality_item_distractors": 0.770828563569651,
+ "B3_plurality_difficulty_conditioned": 0.7442636807335963,
+ "obs_minus_B2_residual_from_no_frontier_line": {
+  "estimate": -0.017332139370598354,
+  "ci95": [
+   -0.03277478381381945,
+   -0.0007545727176301003
+  ]
+ },
+ "obs_minus_B3_residual_from_no_frontier_line": {
+  "estimate": -0.00806086126924882,
+  "ci95": [
+   -0.04554926513218222,
+   0.026786099929717894
+  ]
+ }
+}
+
+   Common mask slopes: {"n_case_steps": 1990, "obs_minus_B2": {"estimate": -0.2955706070530713, "ci95": [-0.3466447577730263, -0.2504697237907086]}, "obs_minus_B3": {"estimate": -0.30287553623454555, "ci95": [-0.4011786586792879, -0.19898318166275714]}}
+
+R2.3 How often comparison models repeat the frontier's wrong answer: {
+ "plurality_errors": {
+  "response_weighted_repeat": 0.40003520920133795,
+  "uniform": 0.21679583693109894,
+  "field": 0.40003520920133795,
+  "repeat_minus_uniform": {
+   "estimate": 0.183239372270239,
+   "ci95": [
+    0.1441282528009194,
+    0.22387268722865858
+   ]
+  },
+  "note": "pooled over all comparison models the field rate equals the repeat rate by construction; compare each model with the field in attraction.csv",
+  "model_equal_repeat": 0.400011411215424,
+  "model_equal_uniform": 0.21679557490504195,
+  "model_equal_field": 0.40004184461545944,
+  "model_item_pairs": 17041,
+  "case_steps": 657
+ },
+ "all_three_missed": {
+  "response_weighted_repeat": 0.43027661993179234,
+  "uniform": 0.21775000451108825,
+  "field": 0.43027661993179234,
+  "repeat_minus_uniform": {
+   "estimate": 0.2125266154207041,
+   "ci95": [
+    0.16377301195940117,
+    0.26364080163105574
+   ]
+  },
+  "note": "pooled over all comparison models the field rate equals the repeat rate by construction; compare each model with the field in attraction.csv",
+  "model_equal_repeat": 0.43029364222074845,
+  "model_equal_uniform": 0.2177496444791931,
+  "model_equal_field": 0.43028119076352406,
+  "model_item_pairs": 10556,
+  "case_steps": 407
+ }
+}
+                 model   acc  plurality_errors_n  plurality_errors_repeat  plurality_errors_uniform  plurality_errors_field  plurality_errors_repeat_minus_field  all_three_missed_repeat  all_three_missed_field
+     gpt-4o-2024-08-06 0.446                 657                    0.409                     0.217                   0.399                                0.010                    0.432                   0.430
+gpt-4o-mini-2024-07-18 0.355                 657                    0.342                     0.217                   0.402                               -0.060                    0.371                   0.432
+    mistral-large-2402 0.465                 657                    0.384                     0.217                   0.400                               -0.017                    0.418                   0.431
+         mixtral-8x22b 0.387                 657                    0.384                     0.217                   0.400                               -0.017                    0.400                   0.431
+         llama-3.1-70b 0.409                 657                    0.381                     0.217                   0.401                               -0.020                    0.388                   0.432
+          qwen-2.5-72b 0.388                 657                    0.371                     0.217                   0.401                               -0.030                    0.381                   0.432
+    mistral-large-2407 0.461                 657                    0.382                     0.217                   0.401                               -0.018                    0.420                   0.430
+           gemma-2-27b 0.339                 657                    0.306                     0.217                   0.404                               -0.098                    0.334                   0.434
+      deepseek-v3-1226 0.405                 657                    0.429                     0.217                   0.399                                0.031                    0.450                   0.429
+    gpt-4.1-2025-04-14 0.536                 657                    0.397                     0.217                   0.400                               -0.003                    0.442                   0.430
+      gpt-5-2025-08-07 0.600                 657                    0.543                     0.217                   0.394                                0.149                    0.577                   0.424
+     claude-sonnet-4.5 0.534                 657                    0.473                     0.217                   0.397                                0.077                    0.538                   0.426
+        gemini-2.5-pro 0.586                 657                    0.484                     0.217                   0.396                                0.088                    0.558                   0.425
+      llama-4-maverick 0.471                 657                    0.347                     0.217                   0.402                               -0.055                    0.396                   0.431
+       qwen3-235b-2507 0.455                 657                    0.399                     0.217                   0.400                               -0.001                    0.435                   0.430
+deepseek-v3.1-terminus 0.432                 657                    0.390                     0.217                   0.400                               -0.011                    0.432                   0.430
+    mistral-medium-3.1 0.437                 657                    0.452                     0.217                   0.398                                0.054                    0.452                   0.429
+           gemma-3-27b 0.351                 657                    0.376                     0.217                   0.401                               -0.025                    0.378                   0.432
+      qwen3.8-max-0902 0.664                 638                    0.444                     0.217                   0.403                                0.040                    0.514                   0.431
+  deepseek-v4-pro-0813 0.552                 656                    0.540                     0.217                   0.395                                0.145                    0.585                   0.424
+       mistral-large-4 0.596                 651                    0.490                     0.217                   0.396                                0.094                    0.578                   0.424
+           gemma-4-31b 0.522                 656                    0.451                     0.217                   0.398                                0.053                    0.468                   0.430
+          llama-3.1-8b 0.331                 657                    0.266                     0.217                   0.405                               -0.139                    0.263                   0.437
+  aion-rp-llama-3.1-8b 0.301                 643                    0.260                     0.217                   0.406                               -0.146                    0.269                   0.438
+mistral-small-24b-2501 0.377                 657                    0.350                     0.217                   0.402                               -0.052                    0.359                   0.433
+   dolphin-mistral-24b 0.367                 657                    0.350                     0.217                   0.402                               -0.052                    0.349                   0.433
+
+R2.4 Whole-distribution correlation against double-miss-matched baseline: {
+ "statistic": "Pearson correlation of the two models' normalised probability vectors over the case's K options on double misses; vectors with zero variance excluded; pair mean over items, then equal weight across pairs",
+ "baseline": "mean correlation among other pairs of models that both missed the same item and whose wrong top answers agree or disagree as the target pair's do",
+ "frontier_pairs": {
+  "estimate": 0.06600239761821396,
+  "ci95": [
+   0.04432097241468401,
+   0.08646760590488407
+  ]
+ },
+ "frontier_evaluable": 1493,
+ "frontier_excluded": 19,
+ "other_2026_pairs": {
+  "estimate": -0.0007632026617249188,
+  "ci95": [
+   -0.009481447196628606,
+   0.007099886373000026
+  ]
+ },
+ "other_2026_evaluable": 9042,
+ "other_2026_excluded": 435,
+ "difference": {
+  "estimate": 0.06676560027993887,
+  "ci95": [
+   0.04645739961037599,
+   0.08689743772859201
+  ]
+ }
+}
+   correct option tied for first on top-1 misses: {"fable@or": {"misses_with_probabilities": 720, "correct_tied_for_first": 14}, "astra@or": {"misses_with_probabilities": 586, "correct_tied_for_first": 1}, "argon@or": {"misses_with_probabilities": 766, "correct_tied_for_first": 10}}
+done: /content/x11b_rerun

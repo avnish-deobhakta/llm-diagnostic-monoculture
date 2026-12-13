@@ -1,0 +1,33 @@
+model,era,lineage,pipeline,eligible,usable_initial,recovered_by_refill,missing_final,with_probabilities,top_only_fallback,accuracy_final
+fable@or,2026,anthropic_claude,OpenRouter rerun (g2g),2070,2070,0,0,2070,0,0.6521739130434783
+astra@or,2026,openai_gpt,OpenRouter rerun (g2g),2070,2070,0,0,2070,0,0.7169082125603865
+argon@or,2026,google_gemini,OpenRouter rerun (g2g),2070,2070,0,0,2070,0,0.6280193236714976
+fable@nat,2026,anthropic_claude,native SDK (registered q2),2070,2070,0,0,2070,0,0.6560386473429952
+astra@nat,2026,openai_gpt,native SDK (registered q2),2070,2070,0,0,2070,0,0.7164251207729468
+argon@nat,2026,google_gemini,native SDK (registered q2),2070,2070,0,0,2070,0,0.6309178743961352
+gpt-4o-2024-08-06,2024,openai_gpt,api.openai.com,2070,2070,0,0,2070,0,0.4458937198067633
+gpt-4o-mini-2024-07-18,2024,openai_gpt,api.openai.com,2070,2070,0,0,2070,0,0.3545893719806763
+mistral-large-2402,2024,mistral,OpenRouter (data collection denied),2070,2070,0,0,2070,0,0.4652173913043478
+mixtral-8x22b,2024,mistral,OpenRouter (data collection denied),2070,2069,0,1,1920,149,0.3866602223296278
+llama-3.1-70b,2024,meta_llama,OpenRouter (data collection denied),2070,2070,0,0,2070,0,0.40869565217391307
+qwen-2.5-72b,2024,alibaba_qwen,OpenRouter (data collection denied),2070,2070,0,0,2070,0,0.3884057971014493
+mistral-large-2407,2024,mistral,OpenRouter (data collection denied),2070,2070,0,0,2070,0,0.4608695652173913
+gemma-2-27b,2024,google_gemma,OpenRouter (data collection denied),2070,2070,0,0,2070,0,0.3386473429951691
+deepseek-v3-1226,2024,deepseek,OpenRouter (data collection denied),2070,2070,0,0,2066,4,0.4048309178743961
+gpt-4.1-2025-04-14,2025,openai_gpt,api.openai.com,2070,2070,0,0,2070,0,0.5362318840579711
+gpt-5-2025-08-07,2025,openai_gpt,api.openai.com,2070,2070,0,0,2070,0,0.6
+claude-sonnet-4.5,2025,anthropic_claude,OpenRouter (data collection denied),2070,2070,0,0,2070,0,0.533816425120773
+gemini-2.5-pro,2025,google_gemini,OpenRouter (data collection denied),2070,2070,0,0,2069,1,0.5859903381642512
+llama-4-maverick,2025,meta_llama,OpenRouter (data collection denied),2070,2070,0,0,2070,0,0.47053140096618357
+qwen3-235b-2507,2025,alibaba_qwen,OpenRouter (data collection denied),2070,2070,0,0,2070,0,0.45458937198067634
+deepseek-v3.1-terminus,2025,deepseek,OpenRouter (data collection denied),2070,2070,0,0,2070,0,0.4318840579710145
+mistral-medium-3.1,2025,mistral,OpenRouter (data collection denied),2070,2070,0,0,2070,0,0.43671497584541064
+gemma-3-27b,2025,google_gemma,OpenRouter (data collection denied),2070,2070,0,0,2069,1,0.351207729468599
+qwen3.8-max-0902,2026,alibaba_qwen,OpenRouter (data collection denied),2070,1952,83,35,1966,69,0.6643734643734643
+deepseek-v4-pro-0813,2026,deepseek,OpenRouter (data collection denied),2070,2067,0,3,2065,2,0.5515239477503628
+mistral-large-4,2026,mistral,OpenRouter (data collection denied),2070,2035,28,7,1988,75,0.5962190984003878
+gemma-4-31b,2026,google_gemma,OpenRouter (data collection denied),2070,2069,0,1,2050,19,0.5224746254229096
+llama-3.1-8b,2024,meta_llama,OpenRouter (data collection denied),2070,2070,0,0,2070,0,0.3309178743961353
+aion-rp-llama-3.1-8b,2025,meta_llama,OpenRouter (data collection denied),2070,2032,0,38,1915,117,0.3006889763779528
+mistral-small-24b-2501,2025,mistral,OpenRouter (data collection denied),2070,2070,0,0,2066,4,0.37681159420289856
+dolphin-mistral-24b,2025,mistral,OpenRouter (data collection denied),2070,2070,0,0,2070,0,0.36666666666666664

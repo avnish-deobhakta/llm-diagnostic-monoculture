@@ -1,0 +1,116 @@
+== x9g  (21:06:28 UTC)
+2070 items; 26 comparison models; B = 2000
+2462 cross-lineage triples (OpenRouter frontier records)
+  native-record sensitivity ...
+
+Primary: slopes on mean member accuracy (per unit accuracy; 95% case-bootstrap CI)
+  gain_vs_mean                   +0.082  (+0.001 to +0.150)
+  gain_indep                     +0.501  (+0.487 to +0.504)
+  gain_minus_indep               -0.419  (-0.502 to -0.340)
+  gain_vs_best                   -0.066  (-0.159 to +0.021)
+  oracle_gain                    -0.200  (-0.276 to -0.117)
+  shortfall                      -0.338  (-0.388 to -0.292)
+  conc_given_2wrong              -0.085  (-0.247 to +0.071)
+  same_wrong                     -0.006  (-0.194 to +0.188)
+  excess                         -0.021  (-0.189 to +0.148)
+  unanimity_rate                 +0.430  (+0.195 to +0.658)
+  silent_error                   -0.460  (-0.580 to -0.345)
+  silent_share_of_errors         -0.312  (-0.535 to -0.094)
+  silent_excess                  -0.025  (-0.095 to +0.043)
+  gain_vs_mean_worst_fallback    +0.114  (+0.061 to +0.160)
+  gain_vs_mean on_acc_and_spread: {"acc": {"estimate": -0.029100163111888712, "ci95": [-0.07562258341067772, 0.024180583241693678]}, "spread": {"estimate": 0.5748612530735803, "ci95": [0.4740955336653034, 0.651453500162329]}}
+  gain_vs_mean on_acc_spread_excess: {"acc": {"estimate": 0.03264468847308723, "ci95": [-0.026191990630227223, 0.09166500466286573]}, "spread": {"estimate": 0.23225792993841807, "ci95": [0.13645726356632426, 0.37065574042628036]}, "excess": {"estimate": -0.21316254705125906, "ci95": [-0.246554298704422, -0.1541669525646422]}}
+  gain_vs_mean share_of_acc_slope_accounted_for_by_excess: {"estimate": 2.121804312490277, "ci95": [-17.696484805376855, 17.077979065596146], "note": "only meaningful when the acc slope without excess is clearly non-zero"}
+  gain_minus_indep on_acc_and_spread: {"acc": {"estimate": -0.5340598039004573, "ci95": [-0.5791976511085016, -0.479962193321414]}, "spread": {"estimate": 0.5976052327148831, "ci95": [0.5116628079316583, 0.6645978833305627]}}
+  gain_minus_indep on_acc_spread_excess: {"acc": {"estimate": -0.4733509315904429, "ci95": [-0.5311610062986764, -0.4155498033229786]}, "spread": {"estimate": 0.2607502421643864, "ci95": [0.17922234387328098, 0.3850823305093027]}, "excess": {"estimate": -0.2095860224459747, "ci95": [-0.24286349519103553, -0.15218644867107292]}}
+  gain_minus_indep share_of_acc_slope_accounted_for_by_excess: {"estimate": 0.11367429614929381, "ci95": [0.03316969245255759, 0.1835758749686491], "note": "only meaningful when the acc slope without excess is clearly non-zero"}
+
+By quintile of mean member accuracy:
+ bin  n_triples  mean_acc_lo  mean_acc_hi  gain_vs_mean  gain_vs_mean_lo  gain_vs_mean_hi  gain_indep  gain_minus_indep  gain_minus_indep_lo  gain_minus_indep_hi  gain_vs_best  conc_given_2wrong  excess  shortfall  silent_share_of_errors  silent_excess
+   1        493        0.364        0.423         0.044            0.036            0.052      -0.052             0.096                0.085                0.106        -0.021              0.774  -0.002      0.039                   0.317          0.004
+   2        492        0.414        0.473         0.054            0.046            0.063      -0.030             0.084                0.071                0.097        -0.057              0.750  -0.017      0.014                   0.280         -0.000
+   3        492        0.446        0.505         0.053            0.045            0.062      -0.014             0.067                0.053                0.080        -0.072              0.748  -0.026     -0.001                   0.253         -0.005
+   4        492        0.481        0.540         0.056            0.047            0.064       0.006             0.050                0.036                0.063        -0.063              0.748  -0.028     -0.008                   0.242         -0.007
+   5        493        0.537        0.596         0.062            0.054            0.069       0.035             0.027                0.014                0.040        -0.036              0.749  -0.015     -0.019                   0.253         -0.004
+
+Sensitivities, slope of gain_vs_mean and of excess on mean accuracy:
+  primary                    n= 2462  gain +0.082 (+0.001 to +0.150)  gain-indep -0.419 (-0.502 to -0.340)  excess -0.021 (-0.189 to +0.148)
+  google_one_lab             n= 2318  gain +0.082 (+0.000 to +0.151)  gain-indep -0.417 (-0.502 to -0.338)  excess -0.026 (-0.194 to +0.143)
+  same_era                   n=  289  gain +0.008 (-0.051 to +0.059)  gain-indep -0.471 (-0.532 to -0.414)  excess +0.201 (+0.057 to +0.360)
+  without_8b_llamas          n= 1946  gain +0.172 (+0.113 to +0.224)  gain-indep -0.330 (-0.389 to -0.275)  excess -0.395 (-0.579 to -0.222)
+  native_frontier_records    n= 2462  gain +0.087 (+0.008 to +0.156)  gain-indep -0.414 (-0.495 to -0.334)  excess -0.040 (-0.207 to +0.132)
+
+Frontier triple: {
+ "models": "astra@or|fable@or|argon@or",
+ "n_items": 2070,
+ "mean_acc": 0.6663446054750403,
+ "acc_best_member": 0.7169082125603865,
+ "plurality_acc": 0.6826086956521739,
+ "gain_vs_mean": 0.016264090177133594,
+ "gain_vs_best": -0.034299516908212646,
+ "oracle_gain": 0.08647342995169083,
+ "maj_correct": 0.6628019323671498,
+ "maj_correct_indep": 0.7409380767853139,
+ "shortfall": -0.07813614441816408,
+ "gain_indep": 0.0745934713102736,
+ "gain_minus_indep": -0.05832938113314001,
+ "conc_given_2wrong": 0.8767908309455588,
+ "same_wrong": 0.7468899764410671,
+ "excess": 0.14884902425935362,
+ "unanimity_rate": 0.6579710144927536,
+ "silent_error": 0.12512077294685992,
+ "silent_share_of_errors": 0.3942161339421613,
+ "silent_excess": 0.034284380657495415,
+ "gain_vs_mean_residual_from_line": {
+  "estimate": -0.05304474649985018,
+  "ci95": [
+   -0.06887479097963707,
+   -0.036796372386298945
+  ]
+ },
+ "gain_minus_indep_residual_from_line": {
+  "estimate": -0.04442810094649996,
+  "ci95": [
+   -0.06155577431804124,
+   -0.026958873642561467
+  ]
+ },
+ "gain_vs_best_residual_from_line": {
+  "estimate": 0.027925421412922626,
+  "ci95": [
+   0.002682786329700332,
+   0.05455496470266876
+  ]
+ },
+ "conc_given_2wrong_residual_from_line": {
+  "estimate": 0.13874765059884187,
+  "ci95": [
+   0.0981899551594659,
+   0.1772233261201538
+  ]
+ },
+ "excess_residual_from_line": {
+  "estimate": 0.17050586997890976,
+  "ci95": [
+   0.125306784663852,
+   0.21868276947518428
+  ]
+ },
+ "silent_share_of_errors_residual_from_line": {
+  "estimate": 0.18368019913258363,
+  "ci95": [
+   0.12277685089113406,
+   0.24764903629722654
+  ]
+ },
+ "silent_excess_residual_from_line": {
+  "estimate": 0.041266891444429334,
+  "ci95": [
+   0.023447421028080805,
+   0.05929318610194694
+  ]
+ },
+ "rank_by_mean_acc": 3,
+ "top20_by_mean_acc_mean_gain_vs_mean": 0.04095104723969345
+}
+done: /content/x11b_rerun

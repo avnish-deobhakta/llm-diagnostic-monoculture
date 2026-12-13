@@ -1,0 +1,50 @@
+{
+ "n_items": 2070,
+ "best_member": "astra@or",
+ "best_member_acc": {
+  "estimate": 0.7169082125603865,
+  "ci95": [
+   0.6793431683480572,
+   0.753497346840328
+  ]
+ },
+ "plurality_acc": {
+  "estimate": 0.6893719806763285,
+  "ci95": [
+   0.6519532380613097,
+   0.7270553486490633
+  ]
+ },
+ "soft_vote_acc": {
+  "estimate": 0.6768115942028986,
+  "ci95": [
+   0.6377678462032148,
+   0.7155297532656023
+  ]
+ },
+ "soft_minus_plurality": {
+  "estimate": -0.01256038647342994,
+  "ci95": [
+   -0.0226946246416466,
+   -0.002895717973503839
+  ]
+ },
+ "soft_minus_best": {
+  "estimate": -0.0400966183574879,
+  "ci95": [
+   -0.06216867469879517,
+   -0.01837524177949712
+  ]
+ },
+ "independent_majority": 0.7400994594770107,
+ "soft_minus_independent": {
+  "estimate": -0.06328786527411212,
+  "ci95": [
+   -0.07639754621088835,
+   -0.04883932148653091
+  ]
+ },
+ "soft_rescues_plurality_errors": 30,
+ "soft_loses_plurality_hits": 56,
+ "frontier_average_misses_correct_at_rank2": 0.5657698056801196
+}

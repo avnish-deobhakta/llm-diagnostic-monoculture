@@ -1,0 +1,15 @@
+This case is from a published medical case report. Case reports tend to describe unusual diagnoses.
+
+Patient information:
+A 58-year-old woman was referred for evaluation of 8 months of progressive shortness of breath, intermittent fever and chills, productive (non–blood-stained) cough, and a 25-kg unintentional weight loss over 6 months. She had no night sweats, dysphagia, or hoarseness. Her medical history was notable only for hypothyroidism treated with levothyroxine. She was a passive smoker, denied tuberculosis exposure, and had no family history of malignancy or pulmonary disease.
+
+Question: Which diagnosis best explains this patient's presentation? Exactly one of the options below is correct.
+
+Options (key: diagnosis):
+A: Medullary thyroid carcinoma
+B: Miliary tuberculosis
+C: Primary lung adenocarcinoma
+D: Papillary thyroid carcinoma
+E: A diagnosis not listed here
+
+Return a JSON object mapping EVERY option key above to your probability that it is correct. Probabilities must sum to 1. Output only the JSON.

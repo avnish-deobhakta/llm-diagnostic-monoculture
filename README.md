@@ -107,6 +107,9 @@ Each frontier model was run twice with the same settings: once through its devel
 | [`code/x12/figures/`](code/x12/figures) | `fig_example.py` (Figure 1) and `figures.py` (Figures 2 to 4) |
 | `code/x9/`, `code/g2f/`, `code/x11a/`, `code/x9g/`, `code/x9p/` to `code/x9z/` | Shared helpers, the model lists (`slate.json`), and archived earlier versions kept so that earlier releases can be regenerated |
 | [`figures/`](figures) | The four manuscript figures as drawn by the scripts above |
+| [`data/`](data) | The 300 cases and the per-item model records: the 26 comparison models and both runs of the three frontier models (one JSON object per call attempt) |
+| [`outputs/`](outputs) | The shipped results, one folder per step of `run_all.sh` (2,000 resamples) |
+| [`sensitivity_gemini31pro/`](sensitivity_gemini31pro) | The release r11 results, computed with Gemini 3.1 Pro preview in place of Gemini 4 Argon in the second run; a labeled sensitivity analysis, not used in the manuscript |
 | [`README.txt`](README.txt) | Release notes: which script produces which table and figure |
 | [`PROVENANCE.md`](PROVENANCE.md), [`MANIFEST.json`](MANIFEST.json) | Where each data file comes from, and the SHA-256 of every file in the full release bundle |
 
@@ -124,13 +127,13 @@ STEPS="x10b" bash run_all.sh       # a single step (here Supplementary Table S10
 STEPS="prompts" bash run_all.sh    # writes the prompt files and the model settings table (seconds)
 ```
 
-`run_all.sh` expects the records in `data/` and writes to `rerun/<step>/`. The records and the shipped outputs are **not in this repository**: they are deposited separately on Zenodo with a DOI (the link will be added here when the deposit is published), as release bundle r12 (`review_bundle_r12.zip`, SHA-256 `6f4c0077f669eefdb6b6652fbe670b822e8227049e62b76e8bee0230cf60322e`). This repository is that bundle without `data/` and `outputs/`; `MANIFEST.json` lists the SHA-256 of every file in it, so a copy of the bundle can be checked against this code.
+`run_all.sh` reads the records in `data/` and writes to `rerun/<step>/`. The per-item model records (`data/`), the shipped results (`outputs/`), and the labeled sensitivity analysis (`sensitivity_gemini31pro/`) are in this repository, which is archived on Zenodo with a DOI (the link will be added here when the deposit is published). The files are those of release bundle r12 (`review_bundle_r12.zip`, SHA-256 `6f4c0077f669eefdb6b6652fbe670b822e8227049e62b76e8bee0230cf60322e`); `MANIFEST.json` lists the SHA-256 of every file.
 
 ## Data and licenses
 
 - **Case reports**: [MedCaseReasoning](https://arxiv.org/abs/2505.11733) (Wu et al., 2025), built from open-access published case reports. The example in Figure 1 quotes one case's text.
 - **Cases, option lists, prompt, and scorer**: the pre-registered companion study, [OSF u7a2s](https://osf.io/u7a2s), registered November 3, 2026, before any model answered a study case.
-- **This repository**: [MIT License](LICENSE) for the code.
+- **This repository**: [MIT License](LICENSE) for the code; the model records and outputs are released under CC BY 4.0. The case text and candidate diagnoses in `data/cases_s2.jsonl` derive from MedCaseReasoning and remain under the terms of that dataset and of the original reports.
 
 ## Citation
 

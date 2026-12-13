@@ -1,0 +1,22 @@
+pair,frontier,double_misses,shared_not_listed,shared_named,different
+fable@or | astra@or,True,458,135,201,122
+fable@or | argon@or,True,575,229,203,143
+astra@or | argon@or,True,479,193,169,117
+qwen3.8-max-0902 | deepseek-v4-pro-0813,False,537,64,263,210
+qwen3.8-max-0902 | mistral-large-4,False,546,54,343,149
+qwen3.8-max-0902 | gemma-4-31b,False,503,51,249,203
+qwen3.8-max-0902 | fable@or,False,468,64,240,164
+qwen3.8-max-0902 | astra@or,False,404,55,214,135
+qwen3.8-max-0902 | argon@or,False,458,75,173,210
+deepseek-v4-pro-0813 | mistral-large-4,False,643,114,322,207
+deepseek-v4-pro-0813 | gemma-4-31b,False,670,140,293,237
+deepseek-v4-pro-0813 | fable@or,False,563,141,229,193
+deepseek-v4-pro-0813 | astra@or,False,470,118,197,155
+deepseek-v4-pro-0813 | argon@or,False,581,182,165,234
+mistral-large-4 | gemma-4-31b,False,601,88,296,217
+mistral-large-4 | fable@or,False,544,100,253,191
+mistral-large-4 | astra@or,False,451,82,203,166
+mistral-large-4 | argon@or,False,527,119,176,232
+gemma-4-31b | fable@or,False,537,130,212,195
+gemma-4-31b | astra@or,False,430,99,155,176
+gemma-4-31b | argon@or,False,544,164,142,238

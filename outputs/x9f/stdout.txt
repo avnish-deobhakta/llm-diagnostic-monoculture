@@ -1,0 +1,484 @@
+== x9f  (20:51:49 UTC)
+{
+ "cases": 300,
+ "nominal_case_steps": 2100,
+ "presented_case_steps": 2070,
+ "cases_by_number_of_steps": {
+  "6": 30,
+  "7": 270
+ },
+ "explanation": "a case with fewer sentences than a step's count is not presented at that step (the final step is the full presentation), so 300 x 7 nominal steps less the steps a short case does not reach"
+}
+2070 items; comparison models with coverage: 26
+
+1. Directional rescue (OpenRouter records):
+first second  first_misses  second_correct  second_repeats_wrong  second_other_wrong  joint_error  error_when_agree  referral_if_disagree  undetected_error_refer_rule
+fable  astra           720           0.364                 0.467               0.169        0.221             0.216                 0.247                        0.162
+fable  argon           720           0.201                 0.600               0.199        0.278             0.272                 0.231                        0.209
+astra  fable           586           0.218                 0.573               0.208        0.221             0.216                 0.247                        0.162
+astra  argon           586           0.183                 0.618               0.200        0.231             0.232                 0.247                        0.175
+argon  fable           766           0.249                 0.564               0.187        0.278             0.272                 0.231                        0.209
+argon  astra           766           0.375                 0.473               0.153        0.231             0.232                 0.247                        0.175
+{
+ "common_items": 2070,
+ "best_single_model": "astra",
+ "best_single_accuracy": {
+  "estimate": 0.7169082125603865,
+  "ci95": [
+   0.6793431683480572,
+   0.753497346840328
+  ]
+ },
+ "plurality_accuracy": {
+  "estimate": 0.6826086956521739,
+  "ci95": [
+   0.6456553820359169,
+   0.7192681087228263
+  ]
+ },
+ "plurality_minus_best": {
+  "estimate": -0.034299516908212646,
+  "ci95": [
+   -0.051542046799916426,
+   -0.015473700841285142
+  ]
+ },
+ "unanimity_refer_rule": {
+  "referral_rate": {
+   "estimate": 0.34202898550724636,
+   "ci95": [
+    0.3073516809323193,
+    0.37783293599106854
+   ]
+  },
+  "undetected_error_rate": {
+   "estimate": 0.12512077294685992,
+   "ci95": [
+    0.09994569586053483,
+    0.1511894425397032
+   ]
+  },
+  "error_among_accepted": {
+   "estimate": 0.19016152716593246,
+   "ci95": [
+    0.15146789083039897,
+    0.23076923076923078
+   ]
+  },
+  "share_of_best_model_errors_referred": {
+   "estimate": 0.5580204778156996,
+   "ci95": [
+    0.4955876280740164,
+    0.6222231590781337
+   ]
+  },
+  "oracle_rescue_of_best_errors": {
+   "estimate": 0.3054607508532423,
+   "ci95": [
+    0.2518336701402415,
+    0.36817094330011774
+   ]
+  }
+ }
+}
+               rescue_rate  flag_rate_on_first_errors  referral_rate  undetected_error_rate
+2024                0.2077                     0.6380         0.5508                 0.1202
+2025                0.2238                     0.6051         0.4900                 0.1311
+2026                0.2694                     0.5473         0.3573                 0.1492
+2026 frontier       0.2651                     0.4509         0.2419                 0.1820
+
+3. Reference panels (pair-equal and item-weighted excess):
+             panel                                group  n_pairs  evaluable  observed  null  pair_equal  pe_lo  pe_hi  item_weighted  iw_lo  iw_hi
+  all_other_models                 frontier, OpenRouter      3.0     1512.0     0.747 0.598       0.149  0.104  0.194          0.149  0.103  0.195
+  all_other_models                     frontier, native      3.0     1473.0     0.736 0.588       0.148  0.102  0.195          0.147  0.102  0.195
+  all_other_models                 other 2026 cross-lab     18.0     9468.0     0.628 0.607       0.022 -0.010  0.053          0.023 -0.009  0.054
+  all_other_models OpenRouter frontier minus other 2026      NaN        NaN       NaN   NaN       0.127  0.089  0.171            NaN    NaN    NaN
+  all_other_models     native frontier minus other 2026      NaN        NaN       NaN   NaN       0.126  0.085  0.170            NaN    NaN    NaN
+  all_other_models     native minus OpenRouter frontier      NaN        NaN       NaN   NaN      -0.001 -0.031  0.027            NaN    NaN    NaN
+     comparison_26                 frontier, OpenRouter      3.0     1509.0     0.746 0.604       0.142  0.096  0.189          0.143  0.097  0.190
+     comparison_26                     frontier, native      3.0     1470.0     0.736 0.604       0.131  0.084  0.181          0.131  0.083  0.180
+     comparison_26                 other 2026 cross-lab     18.0     9465.0     0.628 0.620       0.008 -0.028  0.043          0.009 -0.026  0.042
+     comparison_26 OpenRouter frontier minus other 2026      NaN        NaN       NaN   NaN       0.134  0.095  0.177            NaN    NaN    NaN
+     comparison_26     native frontier minus other 2026      NaN        NaN       NaN   NaN       0.123  0.083  0.166            NaN    NaN    NaN
+     comparison_26     native minus OpenRouter frontier      NaN        NaN       NaN   NaN      -0.011 -0.040  0.017            NaN    NaN    NaN
+   one_per_lineage                 frontier, OpenRouter      3.0     1460.0     0.747 0.642       0.105  0.060  0.153          0.106  0.062  0.154
+   one_per_lineage                     frontier, native      3.0     1421.0     0.732 0.649       0.083  0.037  0.129          0.083  0.036  0.129
+   one_per_lineage                 other 2026 cross-lab     18.0     9266.0     0.630 0.654      -0.024 -0.052  0.003         -0.023 -0.050  0.004
+   one_per_lineage OpenRouter frontier minus other 2026      NaN        NaN       NaN   NaN       0.129  0.091  0.172            NaN    NaN    NaN
+   one_per_lineage     native frontier minus other 2026      NaN        NaN       NaN   NaN       0.107  0.067  0.150            NaN    NaN    NaN
+   one_per_lineage     native minus OpenRouter frontier      NaN        NaN       NaN   NaN      -0.022 -0.053  0.007            NaN    NaN    NaN
+capability_matched                 frontier, OpenRouter      3.0     1468.0     0.746 0.646       0.099  0.053  0.148          0.100  0.054  0.149
+capability_matched                     frontier, native      3.0     1426.0     0.733 0.651       0.081  0.034  0.130          0.081  0.033  0.130
+capability_matched                 other 2026 cross-lab     18.0     9316.0     0.629 0.662      -0.033 -0.062 -0.003         -0.031 -0.061 -0.002
+capability_matched OpenRouter frontier minus other 2026      NaN        NaN       NaN   NaN       0.132  0.093  0.175            NaN    NaN    NaN
+capability_matched     native frontier minus other 2026      NaN        NaN       NaN   NaN       0.114  0.074  0.158            NaN    NaN    NaN
+capability_matched     native minus OpenRouter frontier      NaN        NaN       NaN   NaN      -0.018 -0.049  0.012            NaN    NaN    NaN
+
+2. Event types: {
+ "false": {
+  "double_misses": 9477,
+  "shared_not_listed": 1840,
+  "shared_named": 4125,
+  "different": 3512
+ },
+ "true": {
+  "double_misses": 1512,
+  "shared_not_listed": 557,
+  "shared_named": 573,
+  "different": 382
+ }
+}
+             variant            panel  stage  frontier_evaluable  frontier_observed  frontier_null  frontier_excess  f_lo  f_hi  other2026_excess   o_lo  o_hi  difference   d_lo  d_hi
+   all wrong options all_other_models    all                1512              0.747          0.598            0.149 0.104 0.194             0.022 -0.010 0.053       0.127  0.089 0.171
+   all wrong options all_other_models  early                 843              0.744          0.590            0.154 0.103 0.205             0.014 -0.023 0.050       0.140  0.092 0.188
+   all wrong options all_other_models middle                 586              0.744          0.598            0.145 0.084 0.210             0.029 -0.009 0.065       0.117  0.060 0.177
+   all wrong options all_other_models  final                  83              0.799          0.681            0.119 0.019 0.226             0.041 -0.015 0.098       0.078 -0.031 0.197
+   all wrong options    comparison_26    all                1509              0.746          0.604            0.142 0.096 0.189             0.008 -0.028 0.043       0.134  0.095 0.177
+   all wrong options    comparison_26  early                 843              0.744          0.596            0.148 0.094 0.198            -0.001 -0.041 0.038       0.149  0.101 0.196
+   all wrong options    comparison_26 middle                 583              0.742          0.604            0.138 0.075 0.205             0.016 -0.028 0.057       0.122  0.068 0.184
+   all wrong options    comparison_26  final                  83              0.799          0.680            0.120 0.019 0.228             0.035 -0.027 0.096       0.085 -0.025 0.206
+named diagnoses only all_other_models    all                 646              0.889          0.713            0.177 0.111 0.240             0.095  0.055 0.136       0.082  0.033 0.130
+named diagnoses only all_other_models  early                 330              0.887          0.702            0.185 0.105 0.262             0.108  0.060 0.155       0.077  0.016 0.143
+named diagnoses only all_other_models middle                 274              0.875          0.714            0.161 0.081 0.236             0.087  0.040 0.130       0.074  0.015 0.133
+named diagnoses only all_other_models  final                  42              1.000          0.788            0.212 0.107 0.326             0.049 -0.026 0.126       0.163  0.056 0.284
+named diagnoses only    comparison_26    all                 646              0.889          0.711            0.178 0.110 0.243             0.092  0.050 0.135       0.086  0.038 0.135
+named diagnoses only    comparison_26  early                 330              0.887          0.700            0.187 0.105 0.265             0.103  0.054 0.151       0.084  0.021 0.151
+named diagnoses only    comparison_26 middle                 274              0.875          0.713            0.162 0.080 0.238             0.085  0.035 0.131       0.077  0.018 0.137
+named diagnoses only    comparison_26  final                  42              1.000          0.788            0.212 0.109 0.323             0.045 -0.038 0.126       0.167  0.060 0.287
+
+4. Gradient: {
+ "baseline_all_frontier_pairs": {
+  "slope": 0.7821721263596019,
+  "ci95": [
+   0.6088950655409343,
+   0.9753455654054234
+  ],
+  "n_models": 26
+ },
+ "quadratic": {
+  "coef": [
+   -1.205435569969404,
+   1.9249898148635887,
+   -0.7063662210988335
+  ],
+  "quad_ci95": [
+   -2.552565288560793,
+   0.4470562350132166
+  ],
+  "r2_linear": 0.8190053499846616,
+  "r2_quadratic": 0.8376089901582411,
+  "zero_crossing_descriptive": 0.5712003285169501
+ },
+ "cross_lab_frontier_pairs_only": {
+  "slope": 0.7823512193677715,
+  "ci95": [
+   0.606718317736428,
+   0.9746335918875557
+  ],
+  "n_models": 26
+ },
+ "common_item_mask": {
+  "slope": 0.7779796310502807,
+  "ci95": [
+   0.6062146877964233,
+   0.9681487546976771
+  ],
+  "n_models": 26,
+  "common_items": 1990
+ },
+ "comparison_panel_null": {
+  "slope": 0.7835764912060056,
+  "ci95": [
+   0.607586492478357,
+   0.977179723285839
+  ],
+  "n_models": 26
+ },
+ "standardised_stage_x_difficulty": {
+  "slope": 0.786731398756453,
+  "ci95": [
+   0.6141170128288244,
+   0.9755920804803693
+  ],
+  "n_models": 26
+ },
+ "era_fixed_effects": {
+  "slope": 0.7629362750176103,
+  "ci95": [
+   0.5773058438382636,
+   0.9422966932583666
+  ],
+  "n_models": 26
+ },
+ "lineage_fixed_effects": {
+  "slope": 0.7258120916406348,
+  "ci95": [
+   0.5447023002074615,
+   0.9271948255726227
+  ],
+  "n_models": 26
+ },
+ "within_era": {
+  "2024": {
+   "slope": 0.8078797311503816,
+   "ci95": [
+    0.443937869820226,
+    1.18086460433233
+   ],
+   "n_models": 10
+  },
+  "2025": {
+   "slope": 0.8317624548429321,
+   "ci95": [
+    0.6265535345329396,
+    1.0469325984661784
+   ],
+   "n_models": 12
+  },
+  "2026": {
+   "slope": 0.07560340457989216,
+   "ci95": [
+    -0.3831120720008209,
+    0.4910728452654297
+   ],
+   "n_models": 4
+  }
+ },
+ "leave_one_lineage_out": {
+  "alibaba_qwen": {
+   "slope": 0.8562187626283729,
+   "n_models": 23
+  },
+  "anthropic_claude": {
+   "slope": 0.7750389139436816,
+   "n_models": 25
+  },
+  "deepseek": {
+   "slope": 0.7703054912377443,
+   "n_models": 23
+  },
+  "google_gemini": {
+   "slope": 0.7734327692219927,
+   "n_models": 25
+  },
+  "google_gemma": {
+   "slope": 0.7852403205070194,
+   "n_models": 23
+  },
+  "meta_llama": {
+   "slope": 0.7132836538120189,
+   "n_models": 22
+  },
+  "mistral": {
+   "slope": 0.8048944801562538,
+   "n_models": 19
+  },
+  "openai_gpt": {
+   "slope": 0.7774329046661085,
+   "n_models": 22
+  }
+ }
+}
+                 model  era          lineage  accuracy  excess  accuracy_common_mask  excess_common_mask  excess_standardised
+     gpt-4o-2024-08-06 2024       openai_gpt     0.446  -0.093                 0.449              -0.088               -0.095
+gpt-4o-mini-2024-07-18 2024       openai_gpt     0.355  -0.165                 0.355              -0.162               -0.168
+    mistral-large-2402 2024          mistral     0.465  -0.119                 0.468              -0.111               -0.124
+         mixtral-8x22b 2024          mistral     0.387  -0.136                 0.392              -0.134               -0.138
+         llama-3.1-70b 2024       meta_llama     0.409  -0.105                 0.408              -0.105               -0.106
+          qwen-2.5-72b 2024     alibaba_qwen     0.388  -0.127                 0.390              -0.121               -0.128
+    mistral-large-2407 2024          mistral     0.461  -0.117                 0.464              -0.109               -0.124
+           gemma-2-27b 2024     google_gemma     0.339  -0.202                 0.340              -0.199               -0.204
+      deepseek-v3-1226 2024         deepseek     0.405  -0.075                 0.409              -0.073               -0.075
+    gpt-4.1-2025-04-14 2025       openai_gpt     0.536  -0.073                 0.537              -0.065               -0.072
+      gpt-5-2025-08-07 2025       openai_gpt     0.600   0.058                 0.606               0.060                0.055
+     claude-sonnet-4.5 2025 anthropic_claude     0.534  -0.010                 0.539              -0.010               -0.009
+        gemini-2.5-pro 2025    google_gemini     0.586   0.025                 0.590               0.027                0.025
+      llama-4-maverick 2025       meta_llama     0.471  -0.137                 0.471              -0.130               -0.139
+       qwen3-235b-2507 2025     alibaba_qwen     0.455  -0.104                 0.459              -0.103               -0.109
+deepseek-v3.1-terminus 2025         deepseek     0.432  -0.103                 0.435              -0.099               -0.103
+    mistral-medium-3.1 2025          mistral     0.437  -0.044                 0.440              -0.041               -0.040
+           gemma-3-27b 2025     google_gemma     0.351  -0.128                 0.352              -0.126               -0.129
+      qwen3.8-max-0902 2026     alibaba_qwen     0.664   0.016                 0.666               0.016                0.018
+  deepseek-v4-pro-0813 2026         deepseek     0.552   0.037                 0.557               0.035                0.033
+       mistral-large-4 2026          mistral     0.596   0.006                 0.598               0.011                0.003
+           gemma-4-31b 2026     google_gemma     0.522  -0.011                 0.524              -0.008               -0.011
+          llama-3.1-8b 2024       meta_llama     0.331  -0.238                 0.329              -0.239               -0.240
+  aion-rp-llama-3.1-8b 2025       meta_llama     0.301  -0.258                 0.300              -0.259               -0.262
+mistral-small-24b-2501 2025          mistral     0.377  -0.158                 0.379              -0.155               -0.160
+   dolphin-mistral-24b 2025          mistral     0.367  -0.152                 0.368              -0.148               -0.153
+
+5. Self-pairs: {
+ "fable": {
+  "double_misses": 618,
+  "estimate": 0.8640776699029126,
+  "ci95": [
+   0.8344591769863509,
+   0.8915691021543001
+  ]
+ },
+ "astra": {
+  "double_misses": 516,
+  "estimate": 0.9166666666666666,
+  "ci95": [
+   0.8893311224814954,
+   0.9418191906845085
+  ]
+ },
+ "argon": {
+  "double_misses": 667,
+  "estimate": 0.8875562218890555,
+  "ci95": [
+   0.8558842472723526,
+   0.9159043161532533
+  ]
+ }
+}
+Common set: {
+ "fable | astra": {
+  "items_all_four_missed": 388,
+  "self_fable": {
+   "estimate": 0.8865979381443299,
+   "ci95": [
+    0.8507379997519329,
+    0.9199107551487414
+   ]
+  },
+  "self_astra": {
+   "estimate": 0.9072164948453608,
+   "ci95": [
+    0.8753619173792605,
+    0.9371862330978564
+   ]
+  },
+  "cross_openrouter": {
+   "estimate": 0.7628865979381443,
+   "ci95": [
+    0.6993158132227181,
+    0.8230965909090908
+   ]
+  },
+  "cross_native": {
+   "estimate": 0.7525773195876289,
+   "ci95": [
+    0.686699524333674,
+    0.8068088227085827
+   ]
+  },
+  "cross_between_runs": {
+   "estimate": 0.7603092783505154,
+   "ci95": [
+    0.7023932572394843,
+    0.8144067291920477
+   ]
+  },
+  "self_minus_cross": {
+   "estimate": 0.13917525773195882,
+   "ci95": [
+    0.09512545301144752,
+    0.18647020770683262
+   ]
+  }
+ },
+ "fable | argon": {
+  "items_all_four_missed": 485,
+  "self_fable": {
+   "estimate": 0.8597938144329897,
+   "ci95": [
+    0.8235262828535669,
+    0.8933069265700292
+   ]
+  },
+  "self_argon": {
+   "estimate": 0.8865979381443299,
+   "ci95": [
+    0.8496570908670273,
+    0.9193877288126859
+   ]
+  },
+  "cross_openrouter": {
+   "estimate": 0.7463917525773196,
+   "ci95": [
+    0.691951395077809,
+    0.7992047713717694
+   ]
+  },
+  "cross_native": {
+   "estimate": 0.7360824742268042,
+   "ci95": [
+    0.6769539411206078,
+    0.7929004524886878
+   ]
+  },
+  "cross_between_runs": {
+   "estimate": 0.7381443298969073,
+   "ci95": [
+    0.6831074652022618,
+    0.7918193776412366
+   ]
+  },
+  "self_minus_cross": {
+   "estimate": 0.1319587628865979,
+   "ci95": [
+    0.08980124564938634,
+    0.17791209202515218
+   ]
+  }
+ },
+ "astra | argon": {
+  "items_all_four_missed": 406,
+  "self_astra": {
+   "estimate": 0.9137931034482759,
+   "ci95": [
+    0.8804329423888507,
+    0.9419378214118747
+   ]
+  },
+  "self_argon": {
+   "estimate": 0.896551724137931,
+   "ci95": [
+    0.8575197889182058,
+    0.9303954403308786
+   ]
+  },
+  "cross_openrouter": {
+   "estimate": 0.7783251231527094,
+   "ci95": [
+    0.7174986179361179,
+    0.8373259351587525
+   ]
+  },
+  "cross_native": {
+   "estimate": 0.7586206896551724,
+   "ci95": [
+    0.6974983974358975,
+    0.8214350258175559
+   ]
+  },
+  "cross_between_runs": {
+   "estimate": 0.7586206896551724,
+   "ci95": [
+    0.6997730311227187,
+    0.8183123116810315
+   ]
+  },
+  "self_minus_cross": {
+   "estimate": 0.1366995073891626,
+   "ci95": [
+    0.0875307881773399,
+    0.18578718072923206
+   ]
+  }
+ }
+}
+Rank stability: {
+ "triples": 35,
+ "observed_rank": 1,
+ "share_of_resamples_rank_1": 0.995,
+ "rank_95_interval": [
+  1,
+  1
+ ]
+}
+
+Wrote revision_summary.json and c1 to c4 CSVs.
+done: /content/x11b_rerun

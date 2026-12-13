@@ -1,0 +1,54 @@
+== x9h  (20:57:08 UTC)
+2070 items; 26 comparison models; B = 2000
+
+1. Floor (missed by every model):
+ stage  eligible_case_steps  missed_by_every_model  floor  floor_lo  floor_hi
+   all                 2070                     88  0.043     0.029     0.057
+ early                  900                     50  0.056     0.037     0.077
+middle                  870                     36  0.041     0.024     0.060
+ final                  300                      2  0.007     0.000     0.017
+   all three frontier missed 407 case-steps; some comparison model right on 0.784 (0.722 to 0.842)
+   comparison models right per such case-step: {0: 88, 1: 63, 2: 42, 3: 35, 4: 30, 5: 25, 6: 25, 7: 12, 8: 9, 9: 12, 10: 12, 11: 8, 12: 8, 13: 4, 14: 3, 15: 5, 16: 5, 17: 4, 18: 7, 20: 4, 21: 1, 22: 2, 23: 1, 24: 1, 25: 1}
+
+2. Rescue on frontier plurality errors against accuracy: slope 0.129 (-0.036 to 0.305); independence would give slope 1 through the origin
+                 model          lineage  era   acc  rescue_plural  rescue_plural_lo  rescue_plural_hi  n_plurality_errors  rescue_all3  agree_when_right  independence_ratio  complement_residual  complement_residual_lo  complement_residual_hi  refer_rate  undetected_error  accuracy_upper_bound_if_referrals_resolved
+  aion-rp-llama-3.1-8b       meta_llama 2025 0.301          0.267             0.218             0.320                 643        0.269             0.316               0.890                0.079                   0.036                   0.126       0.702             0.082                                       0.768
+      qwen3.8-max-0902     alibaba_qwen 2026 0.664          0.306             0.249             0.366                 638        0.210             0.828               0.460                0.070                   0.030                   0.104       0.292             0.139                                       0.782
+          llama-3.1-8b       meta_llama 2024 0.331          0.234             0.190             0.282                 657        0.236             0.376               0.708                0.042                   0.005                   0.080       0.659             0.085                                       0.757
+           gemma-4-31b     google_gemma 2026 0.522          0.252             0.198             0.308                 656        0.190             0.648               0.481                0.034                  -0.008                   0.076       0.414             0.143                                       0.763
+        gemini-2.5-pro    google_gemini 2025 0.586          0.244             0.195             0.296                 657        0.165             0.745               0.416                0.018                  -0.012                   0.047       0.338             0.154                                       0.760
+gpt-4o-mini-2024-07-18       openai_gpt 2024 0.355          0.213             0.160             0.270                 657        0.214             0.420               0.601                0.017                  -0.016                   0.056       0.604             0.109                                       0.750
+         llama-3.1-70b       meta_llama 2024 0.409          0.215             0.169             0.262                 657        0.209             0.499               0.525                0.012                  -0.021                   0.046       0.539             0.121                                       0.751
+      llama-4-maverick       meta_llama 2025 0.471          0.221             0.173             0.272                 657        0.187             0.587               0.469                0.010                  -0.023                   0.046       0.489             0.110                                       0.753
+       mistral-large-4          mistral 2026 0.596          0.237             0.186             0.291                 651        0.146             0.762               0.397                0.010                  -0.022                   0.039       0.324             0.155                                       0.759
+mistral-small-24b-2501          mistral 2025 0.377          0.204             0.159             0.252                 657        0.201             0.457               0.541                0.005                  -0.026                   0.040       0.577             0.111                                       0.747
+          qwen-2.5-72b     alibaba_qwen 2024 0.388          0.202             0.153             0.253                 657        0.214             0.475               0.521                0.002                  -0.031                   0.039       0.558             0.118                                       0.747
+    gpt-4.1-2025-04-14       openai_gpt 2025 0.536          0.221             0.173             0.275                 657        0.167             0.683               0.412                0.002                  -0.029                   0.033       0.408             0.126                                       0.753
+           gemma-2-27b     google_gemma 2024 0.339          0.195             0.144             0.247                 657        0.192             0.406               0.575                0.001                  -0.030                   0.036       0.626             0.097                                       0.744
+deepseek-v3.1-terminus         deepseek 2025 0.432          0.204             0.157             0.253                 657        0.184             0.538               0.472               -0.002                  -0.033                   0.029       0.509             0.124                                       0.747
+       qwen3-235b-2507     alibaba_qwen 2025 0.455          0.199             0.155             0.250                 657        0.179             0.573               0.439               -0.009                  -0.038                   0.023       0.482             0.127                                       0.746
+     claude-sonnet-4.5 anthropic_claude 2025 0.534          0.207             0.164             0.253                 657        0.123             0.686               0.388               -0.012                  -0.042                   0.015       0.382             0.150                                       0.748
+   dolphin-mistral-24b          mistral 2025 0.367          0.183             0.142             0.225                 657        0.184             0.452               0.498               -0.015                  -0.043                   0.015       0.580             0.111                                       0.741
+    mistral-large-2402          mistral 2024 0.465          0.195             0.143             0.247                 657        0.179             0.591               0.419               -0.015                  -0.048                   0.019       0.475             0.122                                       0.744
+    mistral-large-2407          mistral 2024 0.461          0.193             0.142             0.245                 657        0.179             0.585               0.419               -0.016                  -0.048                   0.017       0.479             0.121                                       0.744
+           gemma-3-27b     google_gemma 2025 0.351          0.178             0.131             0.228                 657        0.182             0.432               0.507               -0.017                  -0.047                   0.014       0.586             0.119                                       0.739
+    mistral-medium-3.1          mistral 2025 0.437          0.178             0.134             0.220                 657        0.177             0.557               0.408               -0.028                  -0.054                   0.001       0.476             0.143                                       0.739
+     gpt-4o-2024-08-06       openai_gpt 2024 0.446          0.178             0.132             0.228                 657        0.135             0.570               0.399               -0.029                  -0.058                   0.002       0.481             0.130                                       0.739
+  deepseek-v4-pro-0813         deepseek 2026 0.552          0.186             0.144             0.232                 656        0.128             0.721               0.337               -0.035                  -0.065                  -0.006       0.336             0.171                                       0.742
+      gpt-5-2025-08-07       openai_gpt 2025 0.600          0.190             0.147             0.240                 657        0.108             0.791               0.317               -0.037                  -0.071                  -0.005       0.288             0.172                                       0.743
+      deepseek-v3-1226         deepseek 2024 0.405          0.158             0.115             0.206                 657        0.135             0.519               0.391               -0.044                  -0.071                  -0.014       0.509             0.136                                       0.733
+         mixtral-8x22b          mistral 2024 0.387          0.154             0.115             0.195                 657        0.128             0.495               0.398               -0.046                  -0.073                  -0.018       0.540             0.122                                       0.731
+
+By lineage:
+         lineage  n_models  mean_acc  mean_rescue  mean_residual
+      meta_llama         4     0.378        0.234          0.036
+    alibaba_qwen         3     0.502        0.236          0.021
+   google_gemini         1     0.586        0.244          0.018
+    google_gemma         3     0.404        0.208          0.006
+anthropic_claude         1     0.534        0.207         -0.012
+      openai_gpt         4     0.484        0.201         -0.012
+         mistral         7     0.441        0.192         -0.015
+        deepseek         3     0.463        0.183         -0.027
+
+Native-record sensitivity: slope 0.077; rank correlation of residuals 0.94
+done: /content/x11b_rerun
