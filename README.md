@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25142771"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25142771.svg" alt="DOI"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License"></a>
   <a href="https://osf.io/u7a2s"><img src="https://img.shields.io/badge/OSF-companion%20study%20u7a2s-1682D4.svg" alt="OSF registration of the companion study"></a>
   <a href="https://arxiv.org/abs/2505.11733"><img src="https://img.shields.io/badge/data-MedCaseReasoning-yellow.svg" alt="Dataset"></a>
@@ -127,7 +128,7 @@ STEPS="x10b" bash run_all.sh       # a single step (here Supplementary Table S10
 STEPS="prompts" bash run_all.sh    # writes the prompt files and the model settings table (seconds)
 ```
 
-`run_all.sh` reads the records in `data/` and writes to `rerun/<step>/`. The per-item model records (`data/`), the shipped results (`outputs/`), and the labeled sensitivity analysis (`sensitivity_gemini31pro/`) are in this repository, which is archived on Zenodo with a DOI (the link will be added here when the deposit is published). The files are those of release bundle r12 (`review_bundle_r12.zip`, SHA-256 `6f4c0077f669eefdb6b6652fbe670b822e8227049e62b76e8bee0230cf60322e`); `MANIFEST.json` lists the SHA-256 of every file.
+`run_all.sh` reads the records in `data/` and writes to `rerun/<step>/`. The per-item model records (`data/`), the shipped results (`outputs/`), and the labeled sensitivity analysis (`sensitivity_gemini31pro/`) are in this repository, and release v1.0.1 is archived on Zenodo (https://doi.org/10.5281/zenodo.25142771). The files are those of release bundle r12 (`review_bundle_r12.zip`, SHA-256 `6f4c0077f669eefdb6b6652fbe670b822e8227049e62b76e8bee0230cf60322e`); `MANIFEST.json` lists the SHA-256 of every file.
 
 ## Data and licenses
 
