@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  Deobhakta AA, Drucker D, Rosen RB, Herskowitz W, Tai TYT, Riina N, Harris A, Tsai JC, Pasquale LR<br>
+  Deobhakta AA, Drucker D, Rosen RB, Herskowitz W, Tai TYT, Riina N, Harris A, Tsai JC<br>
   New York Eye and Ear Infirmary of Mount Sinai, Icahn School of Medicine at Mount Sinai &nbsp;·&nbsp;
   <a href="mailto:adeobhakta@nyee.edu">adeobhakta@nyee.edu</a>
 </p>
@@ -91,6 +91,8 @@ Each case report is revealed in stages: its first 1, 2, 3, 4, 6, and 8 sentences
 
 Each frontier model was run twice with the same settings: once through its developer's own API (the first run) and once through OpenRouter with the comparison models' code (the second run). Results use the second run; the first run serves as replication.
 
+> **Author list, December 17, 2026.** The author list was updated to eight authors. No code, record, result, or figure changed. `LICENSE` differs from the copy listed in `MANIFEST.json` only in its copyright line.
+
 > **Correction, December 12, 2026 (release r12).** Releases up to r11 used Gemini 3.1 Pro preview in place of Gemini 4 Argon in the second run: the identifier had been set by naming convention and checked only for availability. Argon was rerun with the correct model and every analysis repeated. The conclusions are unchanged; the numbers on this page are the corrected ones (excess agreement was 0.155, now 0.149; slope was 0.86, now 0.78). The earlier results are kept in the release as a labeled sensitivity analysis (`sensitivity_gemini31pro/`). Details are in [`README.txt`](README.txt) and [`PROVENANCE.md`](PROVENANCE.md).
 
 ## Repository layout
@@ -128,7 +130,7 @@ STEPS="x10b" bash run_all.sh       # a single step (here Supplementary Table S10
 STEPS="prompts" bash run_all.sh    # writes the prompt files and the model settings table (seconds)
 ```
 
-`run_all.sh` reads the records in `data/` and writes to `rerun/<step>/`. The per-item model records (`data/`), the shipped results (`outputs/`), and the labeled sensitivity analysis (`sensitivity_gemini31pro/`) are in this repository, and release v1.0.1 is archived on Zenodo (https://doi.org/10.5281/zenodo.25142771). The files are those of release bundle r12 (`review_bundle_r12.zip`, SHA-256 `6f4c0077f669eefdb6b6652fbe670b822e8227049e62b76e8bee0230cf60322e`); `MANIFEST.json` lists the SHA-256 of every file.
+`run_all.sh` reads the records in `data/` and writes to `rerun/<step>/`. The per-item model records (`data/`), the shipped results (`outputs/`), and the labeled sensitivity analysis (`sensitivity_gemini31pro/`) are in this repository, and release v1.0.1 is archived on Zenodo (https://doi.org/10.5281/zenodo.25142771; later releases are listed under Versions on that record). The files are those of release bundle r12 (`review_bundle_r12.zip`, SHA-256 `6f4c0077f669eefdb6b6652fbe670b822e8227049e62b76e8bee0230cf60322e`); `MANIFEST.json` lists the SHA-256 of every file.
 
 ## Data and licenses
 
@@ -142,7 +144,7 @@ If you use this code, please cite the manuscript (in preparation):
 
 ```bibtex
 @unpublished{deobhakta_shared_errors_2026,
-  author = {Deobhakta, Avnish A. and Drucker, David and Rosen, Richard B. and Herskowitz, William and Tai, Tak Yee Tania and Riina, Nicholas and Harris, Alon and Tsai, James C. and Pasquale, Louis R.},
+  author = {Deobhakta, Avnish A. and Drucker, David and Rosen, Richard B. and Herskowitz, William and Tai, Tak Yee Tania and Riina, Nicholas and Harris, Alon and Tsai, James C.},
   title  = {Shared diagnostic errors across 29 language models: more accurate models converge on the frontier's wrong answers},
   year   = {2026},
   note   = {Manuscript in preparation},
